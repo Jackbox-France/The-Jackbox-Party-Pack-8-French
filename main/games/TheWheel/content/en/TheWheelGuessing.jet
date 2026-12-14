@@ -2,17 +2,19 @@
     "content": [
         {
             "altSpellings": [
-                "Le Cercle"
+                "cercle",
+                "Le Cercle",
+                "circle"
             ],
             "answer": "[i]The Circle[/i]",
             "category": "Cinéma et télévision",
             "clues": [
                 {
-                    "clue": "À l'origine, c'était une émission britannique portant le même nom."
+                    "clue": "Il s'agissait à l'origine d'une émission de télévision britannique du même nom."
                 },
                 {
-                    "clue": "Les participants sont coupés du monde extérieur.",
-                    "clueComment": "Les participants sont coupés du monde extérieur. Je connais bien ce genre de solitude."
+                    "clue": "Les participants sont isolés du monde quotidien.",
+                    "clueComment": "Les participants sont isolés du monde quotidien. Je peux m'identifier à ce genre de solitude."
                 },
                 {
                     "clue": "C'est diffusé sur Netflix.",
@@ -22,18 +24,18 @@
                     "clue": "Chaque joueur commence la compétition en créant un profil de réseau social."
                 },
                 {
-                    "clue": "Les candidats ne se voient jamais en face à face, et les faux profils sont autorisés.",
+                    "clue": "Pendant la compétition, les participants ne se rencontrent jamais en face à face, et le \"catfishing\" est autorisé.",
                     "clueComment": ""
                 },
                 {
-                    "clue": "Le titre de l'émission désigne une forme géométrique. Et non, ce n'est pas « Le Triangle » !"
+                    "clue": "Le titre de l'émission est la plus grande forme que le monde ait jamais connue. Ne vous avisez pas de dire \"Le Triangle\" !"
                 }
             ],
             "followup": "",
             "id": "79651",
             "isValid": "",
-            "prompt": "Quelle est mon émission de téléréalité préférée ?",
-            "reveal": "C'est rond, c'est tendance, c'est…",
+            "prompt": "Quelle est mon émission de télé-réalité compétitive préférée ?",
+            "reveal": "Il est rond, et fier de l'être, c’est...",
             "us": false,
             "x": false
         },
@@ -47,10 +49,11 @@
                 "Mortimer Blake",
                 "Blake et Mortimere",
                 "Blake & Mortimere",
+                "Blake Mortimere",
                 "Les aventures de Blake et Mortimer"
             ],
             "answer": "[i]Blake & Mortimer[/i]",
-            "category": "Bandes dessinées",
+            "category": "Animation et BD",
             "clues": [
                 {
                     "clue": "Cette bande dessinée a été créée en 1946."
@@ -81,12 +84,14 @@
         },
         {
             "altSpellings": [
-                "moteur à combustion",
-                "moteur à explosion",
+                "MAC",
+                "Moteur à explosion",
+                "le moteur à explosion",
+                "un moteur à explosion",
                 "moteur à combustion interne",
                 "moteur thermique"
             ],
-            "answer": "Moteur à combustion interne",
+            "answer": "Moteur à combustion",
             "category": "Histoire",
             "clues": [
                 {

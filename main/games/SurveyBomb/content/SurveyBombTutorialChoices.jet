@@ -1,8 +1,8 @@
 {
-   "content": [
+   "content":[
       {
-         "prompt": "Votre formule de politesse préférée",
-         "choices": [
+         "prompt":"Votre formule de politesse préférée",
+         "choices":[
             "Accolade",
             "Poignée de main",
             "Tope-là",
@@ -11,8 +11,8 @@
          ]
       },
       {
-         "prompt": "Meilleurs ajouts à un chocolat chaud",
-         "choices": [
+         "prompt":"Meilleurs ajouts à un chocolat chaud",
+         "choices":[
             "Guimauves",
             "Crème fouettée",
             "Cannelle",
@@ -21,8 +21,8 @@
          ]
       },
       {
-         "prompt": "Les chapeaux les plus élégants",
-         "choices": [
+         "prompt":"Les chapeaux les plus élégants",
+         "choices":[
             "Haut-de-forme",
             "Bonnet",
             "Chapeau melon",
@@ -31,8 +31,8 @@
          ]
       },
       {
-         "prompt": "Meilleures façons de fermer un pantalon",
-         "choices": [
+         "prompt":"Meilleures façons de fermer un pantalon",
+         "choices":[
             "Bouton",
             "Fermeture éclair",
             "Épingle à nourrice",
@@ -41,8 +41,8 @@
          ]
       },
       {
-         "prompt": "Couleurs de cheveux préférées",
-         "choices": [
+         "prompt":"Couleurs de cheveux préférées",
+         "choices":[
             "Blond",
             "Brun",
             "Noir de jais",
@@ -51,8 +51,8 @@
          ]
       },
       {
-         "prompt": "Meilleurs outils de jardinage",
-         "choices": [
+         "prompt":"Meilleurs outils de jardinage",
+         "choices":[
             "Râteau",
             "Pelle",
             "Cisailles",
@@ -61,8 +61,8 @@
          ]
       },
       {
-         "prompt": "Meilleurs jouets pour bébé",
-         "choices": [
+         "prompt":"Meilleurs jouets pour bébé",
+         "choices":[
             "Hochet",
             "Blocs",
             "Ours en peluche",
@@ -71,8 +71,8 @@
          ]
       },
       {
-         "prompt": "Meilleures choses sur lesquelles s'asseoir",
-         "choices": [
+         "prompt":"Meilleures choses sur lesquelles s'asseoir",
+         "choices":[
             "Fauteuil en cuir",
             "Tabouret de bar",
             "Ballon de yoga",
@@ -81,8 +81,8 @@
          ]
       },
       {
-         "prompt": "Qu'est-ce qui est le plus collant ?",
-         "choices": [
+         "prompt":"Qu'est-ce qui est le plus collant ?",
+         "choices":[
             "Colle",
             "Miel",
             "Goudron",
@@ -91,8 +91,8 @@
          ]
       },
       {
-         "prompt": "Médecins les plus dignes de confiance",
-         "choices": [
+         "prompt":"Médecins les plus dignes de confiance",
+         "choices":[
             "Docteur Denfer",
             "Docteur Oz",
             "Docteur Strange",
@@ -101,8 +101,8 @@
          ]
       },
       {
-         "prompt": "Les capitaines les plus héroïques",
-         "choices": [
+         "prompt":"Les capitaines les plus héroïques",
+         "choices":[
             "Captain America",
             "Capitaine Marvel",
             "Capitaine Kirk",
@@ -111,8 +111,8 @@
          ]
       },
       {
-         "prompt": "Qu'est-ce qui vous fait rire ?",
-         "choices": [
+         "prompt":"Qu'est-ce qui vous fait rire ?",
+         "choices":[
             "Blagues sur les pets",
             "Batailles de tartes",
             "Des mèmes absurdes",
@@ -121,8 +121,8 @@
          ]
       },
       {
-         "prompt": "Meilleures choses à pousser",
-         "choices": [
+         "prompt":"Meilleures choses à pousser",
+         "choices":[
             "Un bouton",
             "Une poussette",
             "Une balançoire",
@@ -131,8 +131,8 @@
          ]
       },
       {
-         "prompt": "Choses préférées à enflammer",
-         "choices": [
+         "prompt":"Choses préférées à enflammer",
+         "choices":[
             "Bougie",
             "Journal",
             "Pétard",
@@ -141,8 +141,8 @@
          ]
       },
       {
-         "prompt": "Pires utilisations de la sauce piquante",
-         "choices": [
+         "prompt":"Pires utilisations de la sauce piquante",
+         "choices":[
             "Dentifrice",
             "Shampooing",
             "Déodorant",
@@ -151,8 +151,8 @@
          ]
       },
       {
-         "prompt": "Les choses les plus cool de l'espace",
-         "choices": [
+         "prompt":"Les choses les plus cool de l'espace",
+         "choices":[
             "Météores",
             "Trous noirs",
             "Étoiles",
