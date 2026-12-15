@@ -9,7 +9,7 @@
    "t": "A",
    "v": "intro",
    "n": "IntroAudio",
-   "s": "I am neither sir or ma’am. I am not a scam or sham. I am the Wheel. The Wheel I am."
+   "s": "Je ne suis ni monsieur ni madame. Ni arnaque ni drame. Je suis la Roue. La Roue, c'est moi."
   },
   {
    "t": "B",
@@ -31,7 +31,7 @@
    "t": "A",
    "v": "followup",
    "n": "FollowupAudio",
-   "s": "I'm not going to do another rhyme, you get the picture."
+   "s": "Je ne vais pas refaire une rime, vous avez compris l'idée."
   },
   {
    "t": "B",
@@ -42,7 +42,7 @@
    "t": "A",
    "v": "outro",
    "n": "OutroAudio",
-   "s": "Oh the places you'll go... like to the next question or the next round of spinning... who can say?"
+   "s": "Oh, tous les endroits où vous irez... la prochaine question, ou la prochaine série de tours... qui sait ?"
   }
  ]
 }
