@@ -213,7 +213,7 @@
                   "Pentecote",
                   "Pentecôte"
                ],
-               "hint":"",
+               "hint":"Ce lundi-là, sept semaines après Pâques, certains travaillent quand même : c'est la journée de solidarité !",
                "text":"Lundi de Pentecôte"
             },
             {
@@ -259,7 +259,7 @@
                   "Noël",
                   "Jour de Noël"
                ],
-               "hint":"",
+               "hint":"Le 25 décembre, ça ne vous dit rien ? Le Père Noël, lui, ne l'oublie jamais !",
                "text":"Le jour de Noël"
             },
             {
@@ -1568,7 +1568,7 @@
                "altSpellings":[
                   
                ],
-               "hint":"",
+               "hint":"Six bouteilles d'eau emballées ensemble sous plastique, ça s'appelle comment ?",
                "text":"pack"
             },
             {
@@ -1746,7 +1746,7 @@
                "altSpellings":[
                   
                ],
-               "hint":"",
+               "hint":"Un château qui se promène tout seul sur ses grandes pattes de métal, vous vous souvenez ?",
                "text":"Le Château Ambulant"
             },
             {
@@ -2776,7 +2776,7 @@
                "altSpellings":[
                   "Boromire"
                ],
-               "hint":"One does not simply gets his name.",
+               "hint":"« On ne rentre pas si facilement dans le Mordor »... Qui a dit ça, déjà ?",
                "text":"Boromir"
             },
             {
@@ -4254,7 +4254,7 @@
                   "Tork Premium",
                   "Tork Extra Soft"
                ],
-               "hint":"",
+               "hint":"Celle-là, on la trouve surtout dans les distributeurs des toilettes du bureau.",
                "text":"Tork"
             },
             {
@@ -5093,7 +5093,7 @@
                "altSpellings":[
                   
                ],
-               "hint":"",
+               "hint":"Elle commence comme une boisson chaude qu'on sert avec un nuage de lait !",
                "text":"Thêta"
             },
             {
@@ -5166,7 +5166,7 @@
                   "Liukang",
                   "Liou Kang"
                ],
-               "hint":"",
+               "hint":"Le moine Shaolin, héros et champion du tournoi : vous l'avez oublié ?",
                "text":"Liu Kang"
             },
             {
@@ -5187,7 +5187,7 @@
                "altSpellings":[
                   
                ],
-               "hint":"",
+               "hint":"La seule combattante du jeu, militaire des forces spéciales !",
                "text":"Sonya Blade"
             },
             {
@@ -5235,14 +5235,14 @@
                   "Chunli",
                   "Chun Li"
                ],
-               "hint":"",
+               "hint":"La seule combattante du jeu, avec ses macarons et ses coups de pied éclair !",
                "text":"Chun-Li"
             },
             {
                "altSpellings":[
                   
                ],
-               "hint":"",
+               "hint":"Le combattant à la peau verte qui envoie des décharges électriques !",
                "text":"Blanka"
             },
             {
@@ -5536,7 +5536,7 @@
                "altSpellings":[
                   "Techno"
                ],
-               "hint":"",
+               "hint":"La matière où l'on démonte des objets pour comprendre comment ils marchent.",
                "text":"Technologie"
             },
             {
@@ -5920,19 +5920,19 @@
             {
                "altSpellings":[
                ],
-               "hint":"",
+               "hint":"Le pays de Mozart et des valses de Vienne !",
                "text":"Autriche"
             },
             {
                "altSpellings":[               
                ],
-               "hint":"",
+               "hint":"Chocolat, montres et fromage à trous : vous voyez lequel ?",
                "text":"Suisse"
             },
             {
                "altSpellings":[
                ],
-               "hint":"",
+               "hint":"Allons, c'est nous ! Le voisin juste de l'autre côté du Rhin !",
                "text":"France"
             },
             {
@@ -5950,7 +5950,7 @@
             {
                "altSpellings":[
                ],
-               "hint":"",
+               "hint":"Le pays des tulipes, des moulins et des vélos !",
                "text":"Pays-Bas"
             }
          ],
@@ -6552,7 +6552,7 @@
                   "terti",
                   "tris"
                ],
-               "hint":"",
+               "hint":"Comme dans tricycle, ou dans triangle !",
                "text":"tri"
             },
             {
@@ -6588,7 +6588,7 @@
                   "hexakis",
                   "shat"
                ],
-               "hint":"",
+               "hint":"Pour six, pensez au début de « sexagénaire » !",
                "text":"sexa"
             },
             {
@@ -6689,7 +6689,7 @@
                   "Côlon",
                   "Cæcum"
                ],
-               "hint":"",
+               "hint":"Le petit, c'est fait... il ne manque plus que son grand frère !",
                "text":"Gros Intestin"
             },
             {
@@ -6793,7 +6793,7 @@
                   "Christiane Weissmuller",
                   "Weismuller"
                ],
-               "hint":"",
+               "hint":"La compagne de Jérôme, qui en a assez de ses aventures !",
                "text":"Christiane"
             }
          ],
@@ -6833,14 +6833,14 @@
                "altSpellings":[
                   
                ],
-               "hint":"",
+               "hint":"Un mélange de cirrus et de stratus : un voile tout fin, très haut dans le ciel.",
                "text":"Cirrostratus"
             },
             {
                "altSpellings":[
                   
                ],
-               "hint":"",
+               "hint":"Cirrus et cumulus réunis : ces petits moutons blancs tout là-haut !",
                "text":"Cirrocumulus"
             },
             {
@@ -6861,7 +6861,7 @@
                "altSpellings":[
                   
                ],
-               "hint":"",
+               "hint":"Un stratus, mais à moyenne altitude : il suffit d'ajouter le bon préfixe.",
                "text":"Altostratus"
             },
             {
@@ -7037,7 +7037,7 @@
                "altSpellings":[
                   "Wallis et Futuna"
                ],
-               "hint":"",
+               "hint":"Deux îles du Pacifique réunies sous un seul nom, avec un « et » au milieu !",
                "text":"Wallis-et-Futuna"
             },
             {
