@@ -1,0 +1,37 @@
+{
+    "table":{
+    "en": {
+        "LANGUAGE_NAME": "Français",
+        "LANGUAGE": "Langue",
+        "PAUSE_PAUSED": "Pause",
+        "PAUSE_ARE_YOU_SURE": "Voulez-vous quitter ?",
+        "PAUSE_PROGRESS_LOST": "Toute la progression en cours sera perdue.",
+        "PAUSE_YES": "Quitter",
+        "PAUSE_NO": "Reprendre",
+        "PAUSE_SELECT": "Sélectionner",
+        "PAUSE_CLOSE": "Fermer",
+        "PAUSE_RESUME": "Reprendre",
+        "PAUSE_RESUME_DESCRIPTION": "",
+        "PAUSE_SETTINGS": "Paramètres",
+        "PAUSE_SETTINGS_DESCRIPTION": "",
+        "PAUSE_RESTART": "Retour au menu du jeu",
+        "PAUSE_RESTART_DESCRIPTION": "",
+        "PAUSE_BACK_TO_PACK": "Retour au Party Pack",
+        "PAUSE_BACK_TO_PACK_DESCRIPTION": "",
+        "PAUSE_EXIT_TO_DESKTOP": "Quitter",
+        "PAUSE_EXIT_TO_DESKTOP_DESCRIPTION": "",
+        "PAUSE_CONFIRMATION_YES": "Oui",
+        "PAUSE_CONFIRMATION_NO": "Non",
+        "PAUSE_CONFIRMATION_EXIT": "Voulez-vous quitter ?",
+        "PAUSE_CONFIRMATION_RESTART": "Voulez-vous recommencer cette partie ?",
+        "PAUSE_CONFIRMATION_BACK_TO_PACK": "Voulez-vous choisir un autre jeu ?",
+        "PAUSE_CHOOSE_ON_DEVICE": "Choisissez sur votre appareil",
+        "BACK": "Retour",
+        "SELECT": "Sélectionner"
+    },
+    "fr": {},
+    "it": {},
+    "de": {},
+    "es": {}
+}
+}
