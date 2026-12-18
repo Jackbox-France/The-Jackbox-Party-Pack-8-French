@@ -111,13 +111,13 @@
     {
       "id": "80849",
       "isValid": "",
-      "weapon": "une abeille",
+      "weapon": "des abeilles",
       "x": false
     },
     {
       "id": "80850",
       "isValid": "",
-      "weapon": "un poney fougueux",
+      "weapon": "un poney emballé",
       "x": false
     },
     {
@@ -237,7 +237,7 @@
     {
       "id": "80871",
       "isValid": "",
-      "weapon": "une collection de coffret DVD",
+      "weapon": "un coffret DVD",
       "x": false
     },
     {
@@ -297,7 +297,7 @@
     {
       "id": "80884",
       "isValid": "",
-      "weapon": "le coeur brisé",
+      "weapon": "un cœur brisé",
       "x": false
     },
     {
@@ -309,7 +309,7 @@
     {
       "id": "80886",
       "isValid": "",
-      "weapon": "une overdose en vitamine C",
+      "weapon": "une overdose de vitamine C",
       "x": true
     },
     {
@@ -357,7 +357,7 @@
     {
       "id": "80895",
       "isValid": "",
-      "weapon": "un casse-tête",
+      "weapon": "le sport",
       "x": false
     },
     {
@@ -387,7 +387,7 @@
     {
       "id": "80900",
       "isValid": "",
-      "weapon": "un banc de poisson rouge",
+      "weapon": "un banc de poissons rouges",
       "x": false
     },
     {
@@ -429,13 +429,13 @@
     {
       "id": "80907",
       "isValid": "",
-      "weapon": "un contact visuel incessant",
+      "weapon": "un regard insistant",
       "x": false
     },
     {
       "id": "80908",
       "isValid": "",
-      "weapon": "un panier de shopping",
+      "weapon": "un caddie",
       "x": false
     },
     {
@@ -495,7 +495,7 @@
     {
       "id": "80919",
       "isValid": "",
-      "weapon": "un rayon laser",
+      "weapon": "des rayons laser",
       "x": false
     },
     {
@@ -645,7 +645,7 @@
     {
       "id": "81591",
       "isValid": "",
-      "weapon": "une forte odeur des aisselles",
+      "weapon": "une odeur d'aisselles",
       "x": false
     },
     {
@@ -693,7 +693,7 @@
     {
       "id": "81640",
       "isValid": "",
-      "weapon": "des claquettes",
+      "weapon": "une chaussure de claquettes",
       "x": false
     },
     {
@@ -705,7 +705,7 @@
     {
       "id": "81643",
       "isValid": "",
-      "weapon": "une camionnette",
+      "weapon": "un monospace",
       "x": false
     },
     {
@@ -783,13 +783,13 @@
     {
       "id": "81672",
       "isValid": "",
-      "weapon": "une grenade",
+      "weapon": "des grenades",
       "x": false
     },
     {
       "id": "81673",
       "isValid": "",
-      "weapon": "une chaîne d'e-mail",
+      "weapon": "une chaîne de mails",
       "x": false
     },
     {
@@ -807,7 +807,7 @@
     {
       "id": "81678",
       "isValid": "",
-      "weapon": "une boule d'énergie magique",
+      "weapon": "un orbe mystérieux",
       "x": false
     },
     {
@@ -849,7 +849,7 @@
     {
       "id": "81688",
       "isValid": "",
-      "weapon": "un adolescent emo",
+      "weapon": "des ados emo",
       "x": false
     },
     {
@@ -903,7 +903,7 @@
     {
       "id": "81752",
       "isValid": "",
-      "weapon": "une bouilloire",
+      "weapon": "une bouilloire anglaise",
       "x": false
     },
     {
@@ -1005,7 +1005,7 @@
     {
       "id": "81773",
       "isValid": "",
-      "weapon": "une boule de paille du far west",
+      "weapon": "un virevoltant",
       "x": false
     },
     {
@@ -1029,7 +1029,7 @@
     {
       "id": "81780",
       "isValid": "",
-      "weapon": "une cuisse de dinde géant",
+      "weapon": "une cuisse de dinde géante",
       "x": false
     },
     {
@@ -1047,7 +1047,7 @@
     {
       "id": "81786",
       "isValid": "",
-      "weapon": "une main froide",
+      "weapon": "des mains froides",
       "x": false
     },
     {
@@ -1077,13 +1077,13 @@
     {
       "id": "81935",
       "isValid": "",
-      "weapon": "une lettre contenant des mots forts",
+      "weapon": "une lettre bien sentie",
       "x": false
     },
     {
       "id": "81936",
       "isValid": "",
-      "weapon": "une masse",
+      "weapon": "une masse d'armes",
       "x": false
     },
     {
@@ -1101,7 +1101,7 @@
     {
       "id": "82244",
       "isValid": "",
-      "weapon": "une bibliothèque lourde",
+      "weapon": "une lourde bibliothèque",
       "x": false
     },
     {
@@ -1149,7 +1149,7 @@
     {
       "id": "82260",
       "isValid": "",
-      "weapon": "une plainte",
+      "weapon": "des jérémiades",
       "x": false
     },
     {
@@ -1173,13 +1173,13 @@
     {
       "id": "82268",
       "isValid": "",
-      "weapon": "des mauvais restes",
+      "weapon": "de mauvais restes",
       "x": false
     },
     {
       "id": "82271",
       "isValid": "",
-      "weapon": "un mixer futuriste",
+      "weapon": "un mixeur futuriste",
       "x": false
     },
     {
@@ -1227,7 +1227,7 @@
     {
       "id": "82314",
       "isValid": "",
-      "weapon": "un dessin animé",
+      "weapon": "un anime",
       "x": false
     },
     {
@@ -1251,7 +1251,7 @@
     {
       "id": "82437",
       "isValid": "",
-      "weapon": "un travail de jour",
+      "weapon": "un boulot de bureau",
       "x": false
     },
     {
@@ -1263,13 +1263,13 @@
     {
       "id": "82447",
       "isValid": "",
-      "weapon": "une guêpe",
+      "weapon": "des guêpes",
       "x": false
     },
     {
       "id": "82451",
       "isValid": "",
-      "weapon": "un cheval",
+      "weapon": "des chevaux",
       "x": false
     },
     {
@@ -1311,13 +1311,13 @@
     {
       "id": "82499",
       "isValid": "",
-      "weapon": "la parenté",
+      "weapon": "la parentalité",
       "x": false
     },
     {
       "id": "82598",
       "isValid": "",
-      "weapon": "un cookie radioactif",
+      "weapon": "des cookies radioactifs",
       "x": false
     },
     {
@@ -1329,7 +1329,7 @@
     {
       "id": "82602",
       "isValid": "",
-      "weapon": "un bâton de mascara",
+      "weapon": "une brosse à mascara",
       "x": false
     },
     {
@@ -1341,7 +1341,7 @@
     {
       "id": "82612",
       "isValid": "",
-      "weapon": "un pantalon à jambes larges",
+      "weapon": "un pantalon pattes d'éléphant",
       "x": false
     },
     {
@@ -1359,7 +1359,7 @@
     {
       "id": "82776",
       "isValid": "",
-      "weapon": "un plat de fruits de mer",
+      "weapon": "un plateau de fruits de mer",
       "x": false
     },
     {
@@ -1407,7 +1407,7 @@
     {
       "id": "82784",
       "isValid": "",
-      "weapon": "des chips et salsa",
+      "weapon": "des chips et leur sauce",
       "x": false
     },
     {
@@ -1419,7 +1419,7 @@
     {
       "id": "82924",
       "isValid": "",
-      "weapon": "une vitrine de souvenirs",
+      "weapon": "un verre à shot souvenir",
       "x": false
     },
     {
@@ -1443,7 +1443,7 @@
     {
       "id": "82930",
       "isValid": "",
-      "weapon": "une rumeur",
+      "weapon": "des rumeurs",
       "x": false
     },
     {
@@ -1467,7 +1467,7 @@
     {
       "id": "83128",
       "isValid": "",
-      "weapon": "une chenille de personnes",
+      "weapon": "la danse en ligne",
       "x": false
     },
     {
@@ -1533,7 +1533,7 @@
     {
       "id": "83139",
       "isValid": "",
-      "weapon": "un combat de hockey",
+      "weapon": "une bagarre de hockey",
       "x": false
     },
     {
@@ -1563,7 +1563,7 @@
     {
       "id": "83146",
       "isValid": "",
-      "weapon": "une trahison!",
+      "weapon": "une trahison !",
       "x": false
     },
     {
@@ -1593,7 +1593,7 @@
     {
       "id": "83155",
       "isValid": "",
-      "weapon": "une mauvaise journée",
+      "weapon": "une coiffure ratée",
       "x": false
     },
     {
@@ -1611,7 +1611,7 @@
     {
       "id": "83290",
       "isValid": "",
-      "weapon": "de la purée de potiron",
+      "weapon": "du houmous",
       "x": false
     },
     {
@@ -1623,7 +1623,7 @@
     {
       "id": "83294",
       "isValid": "",
-      "weapon": "de la fumée",
+      "weapon": "du smog",
       "x": false
     },
     {
@@ -1689,7 +1689,7 @@
     {
       "id": "83317",
       "isValid": "",
-      "weapon": "un morceau de charbon",
+      "weapon": "des braises ardentes",
       "x": false
     },
     {
@@ -1755,7 +1755,7 @@
     {
       "id": "83411",
       "isValid": "",
-      "weapon": "du kebab de poulet",
+      "weapon": "des brochettes de poulet",
       "x": false
     },
     {
@@ -1779,7 +1779,7 @@
     {
       "id": "83415",
       "isValid": "",
-      "weapon": "un bonbon périmé",
+      "weapon": "des bonbons périmés",
       "x": false
     },
     {
@@ -1791,13 +1791,13 @@
     {
       "id": "83417",
       "isValid": "",
-      "weapon": "un pull de noël",
+      "weapon": "un pull tout doux",
       "x": false
     },
     {
       "id": "83418",
       "isValid": "",
-      "weapon": "de la forte pluie",
+      "weapon": "une pluie torrentielle",
       "x": false
     },
     {
@@ -1905,7 +1905,7 @@
     {
       "id": "83439",
       "isValid": "",
-      "weapon": "une batte de cricket",
+      "weapon": "une batte en plastique",
       "x": false
     },
     {
@@ -1989,7 +1989,7 @@
     {
       "id": "83602",
       "isValid": "",
-      "weapon": "mort par du chocolat",
+      "weapon": "la mort par le chocolat",
       "x": false
     },
     {
@@ -2127,7 +2127,7 @@
     {
       "id": "84085",
       "isValid": "",
-      "weapon": "une famille des ratons laveurs",
+      "weapon": "une famille de ratons laveurs",
       "x": false
     },
     {
@@ -2151,7 +2151,7 @@
     {
       "id": "84099",
       "isValid": "",
-      "weapon": "la danse hip-hop",
+      "weapon": "un battle de danse",
       "x": false
     },
     {
@@ -2163,7 +2163,7 @@
     {
       "id": "84107",
       "isValid": "",
-      "weapon": "un beignet",
+      "weapon": "un beignet à la confiture",
       "x": false
     },
     {
@@ -2217,7 +2217,7 @@
     {
       "id": "84517",
       "isValid": "",
-      "weapon": "un bateau an mauvais état",
+      "weapon": "un bateau qui prend l'eau",
       "x": false
     },
     {
@@ -2235,7 +2235,7 @@
     {
       "id": "84529",
       "isValid": "",
-      "weapon": "une longue ligne de caisse",
+      "weapon": "une longue file d'attente à la caisse",
       "x": false
     },
     {
@@ -2271,13 +2271,13 @@
     {
       "id": "84611",
       "isValid": "",
-      "weapon": "un bûcheron",
+      "weapon": "une broyeuse à bois",
       "x": false
     },
     {
       "id": "84614",
       "isValid": "",
-      "weapon": "un congélateur",
+      "weapon": "une chambre froide",
       "x": false
     },
     {
@@ -2367,7 +2367,7 @@
     {
       "id": "85030",
       "isValid": "",
-      "weapon": "une tarte au visage",
+      "weapon": "une tarte à la crème en pleine figure",
       "x": false
     },
     {
@@ -2415,7 +2415,7 @@
     {
       "id": "85172",
       "isValid": "",
-      "weapon": "des talons de 6 pouces",
+      "weapon": "des talons de 15 cm",
       "x": false
     },
     {
@@ -2439,7 +2439,7 @@
     {
       "id": "85181",
       "isValid": "",
-      "weapon": "le génie de la lampe",
+      "weapon": "une lampe à génie",
       "x": false
     },
     {
@@ -2493,7 +2493,7 @@
     {
       "id": "85574",
       "isValid": "",
-      "weapon": "un rayon cosmique",
+      "weapon": "des rayons cosmiques",
       "x": false
     },
     {
@@ -2523,7 +2523,7 @@
     {
       "id": "85588",
       "isValid": "",
-      "weapon": "jack-dans-la-boîte",
+      "weapon": "une boîte à surprise",
       "x": false
     },
     {
