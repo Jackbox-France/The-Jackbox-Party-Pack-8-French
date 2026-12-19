@@ -16,16 +16,16 @@
             "Guimauves",
             "Crème fouettée",
             "Cannelle",
-            "Canne à sucre",
+            "Sucre d'orge",
             "Zeste d'orange"
          ]
       },
       {
-         "prompt":"Chapeaux les plus cool",
+         "prompt":"Les chapeaux les plus élégants",
          "choices":[
-            "Chapeau",
+            "Haut-de-forme",
             "Bonnet",
-            "Fedora",
+            "Chapeau melon",
             "Béret",
             "Couronne"
          ]
@@ -43,8 +43,8 @@
       {
          "prompt":"Couleurs de cheveux préférées",
          "choices":[
-            "Blonde",
-            "Brunette",
+            "Blond",
+            "Brun",
             "Noir de jais",
             "Gris",
             "Chauve"
@@ -55,7 +55,7 @@
          "choices":[
             "Râteau",
             "Pelle",
-            "Cisaille",
+            "Cisailles",
             "Houe",
             "Tondeuse"
          ]
@@ -67,13 +67,13 @@
             "Blocs",
             "Ours en peluche",
             "Clés",
-            "Caillou cool"
+            "Un caillou bien pointu"
          ]
       },
       {
          "prompt":"Meilleures choses sur lesquelles s'asseoir",
          "choices":[
-            "Causeuse",
+            "Fauteuil en cuir",
             "Tabouret de bar",
             "Ballon de yoga",
             "Banc en bois",
@@ -81,7 +81,7 @@
          ]
       },
       {
-         "prompt":"Qu'est-ce qui est le plus collant",
+         "prompt":"Qu'est-ce qui est le plus collant ?",
          "choices":[
             "Colle",
             "Miel",
@@ -93,17 +93,17 @@
       {
          "prompt":"Médecins les plus dignes de confiance",
          "choices":[
-            "Dr. Evil",
-            "Dr. Oz",
-            "Dr. Strange",
-            "Dr. Seuss",
-            "Dr. Ruth"
+            "Docteur Denfer",
+            "Docteur Oz",
+            "Docteur Strange",
+            "Docteur Seuss",
+            "Docteur Ruth"
          ]
       },
       {
          "prompt":"Les capitaines les plus héroïques",
          "choices":[
-            "Cap'tain America",
+            "Captain America",
             "Capitaine Marvel",
             "Capitaine Kirk",
             "Capitaine Planète",
@@ -115,7 +115,7 @@
          "choices":[
             "Blagues sur les pets",
             "Batailles de tartes",
-            "Memes bizarres",
+            "Des mèmes absurdes",
             "Singeries de chats",
             "Jeux de mots"
          ]
@@ -151,7 +151,7 @@
          ]
       },
       {
-         "prompt":"Les parties les plus froides de l'espace",
+         "prompt":"Les choses les plus cool de l'espace",
          "choices":[
             "Météores",
             "Trous noirs",
