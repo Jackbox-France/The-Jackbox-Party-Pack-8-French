@@ -1,0 +1,2863 @@
+{
+ "content": [
+  {
+   "altSpellings": [],
+   "id": "77072",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} dans son élément",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "77113",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son utopie",
+   "tags": [
+    "subjective",
+    "nonhuman"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "77140",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} quand un conflit éclate",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} quand...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "77141",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son talent secret",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "77152",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son alter ego",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "77153",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et sa vision d'un vendredi soir parfait",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et sa vision...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "77154",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} ne ferait jamais ça...",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "77155",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} en dieu grec",
+   "tags": [
+    "literal"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "77156",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} dans 20 ans",
+   "tags": [
+    "da-personal",
+    "subjective"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "77615",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son pas de danse signature",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "77616",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son meilleur souvenir avec ce groupe",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "77618",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} main dans la main avec sa plus grande peur",
+   "tags": [
+    "da-personal",
+    "subjective"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "77619",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} réincarné dans sa prochaine vie",
+   "tags": [
+    "nonhuman"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "77620",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et sa bête noire numéro un",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "78025",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son plan diabolique",
+   "tags": [
+    "#da-personal",
+    "da-yes",
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "78026",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} à la retraite",
+   "tags": [
+    "#da-personal",
+    "da-yes",
+    "subjective"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "78027",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et le plus beau jour de sa vie",
+   "tags": [
+    "#da-personal",
+    "da-yes",
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "78192",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et ses derniers instants, sans doute",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": true
+  },
+  {
+   "altSpellings": [],
+   "id": "78193",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son vilain petit secret",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "78790",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} en pleine puberté",
+   "tags": [
+    "literal"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": true
+  },
+  {
+   "altSpellings": [],
+   "id": "78792",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} en mode méchant",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} en mode...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "79783",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} trébuche devant son idole",
+   "tags": [
+    "#da-personal",
+    "subjective"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80033",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et sa vraie forme",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80034",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} réalise son rêve",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80154",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} en couverture d'un roman à l'eau de rose",
+   "tags": [
+    "literal"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80155",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son palais royal",
+   "tags": [
+    "nonhuman"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80156",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son grignotage de minuit préféré",
+   "tags": [
+    "nonhuman"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80157",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} en méchant de conte de fées",
+   "tags": [
+    "literal"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80158",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et sa boutique préférée au centre commercial",
+   "tags": [
+    "nonhuman"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80159",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et sa recette de la détente",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80160",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} en personnage terrifiant d'émission pour enfants",
+   "tags": [
+    "literal"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80162",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et le job de ses rêves",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80194",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son premier souvenir d'enfance",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80196",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} il y a cinq minutes",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80200",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} qui essaie de draguer",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": true
+  },
+  {
+   "altSpellings": [],
+   "id": "80202",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et la meilleure décision de sa vie",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80350",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son mardi soir parfait",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80351",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son plaisir coupable",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80352",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son pas de danse préféré",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80354",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et sa grosse soirée",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80355",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son thème de soirée préféré",
+   "tags": [
+    "nonhuman"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80356",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et le concert de ses rêves",
+   "tags": [
+    "nonhuman"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80405",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son dessert préféré qui explose",
+   "tags": [
+    "literal",
+    "nonhuman"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80407",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} qui grignote en douce à minuit",
+   "tags": [
+    "literal",
+    "nonhuman"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80408",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son visage qui change de place",
+   "tags": [
+    "literal"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80472",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et la raison pour laquelle il fera le buzz un jour",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80475",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et ses affaires en suspens",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80477",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et sa crise de la quarantaine",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80478",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} dans la dernière scène de son biopic",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80485",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} si c'était une star de TikTok",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} si...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80486",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son arrière-arrière-arrière-petit-enfant",
+   "tags": [
+    "nonhuman"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80487",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} s'il était né au XIXe siècle",
+   "tags": [
+    "literal"
+   ],
+   "title": "{{PLAYER}} si...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80488",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} dans un univers parallèle",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80489",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son rêve récurrent",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80490",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et sa dernière rêverie",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80491",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et l'activité qu'il déteste le plus",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80492",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son rêve fiévreux",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80493",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son enfer",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": true
+  },
+  {
+   "altSpellings": [],
+   "id": "80495",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et sa vision du sport",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80496",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son prochain scandale",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80498",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} dans l'épreuve olympique qu'il dominerait",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80499",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son monde imaginaire",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80500",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et sa vision d'une *folle soirée*",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et sa vision...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80501",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} qui se lâche complètement",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80503",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et sa vision du paradis",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80507",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son métier dans 10 ans",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80586",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son relooking renversant",
+   "tags": [
+    "da-personal",
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80589",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} en mode bête de course",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80933",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son attaque spéciale",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80934",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} le jour où tout est inversé",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80935",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son activité préférée",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80938",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et sa série préférée",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80940",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} quand il regarde de la téléréalité",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} quand...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80942",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} après avoir annulé ses plans",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80944",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son esprit pendant la méditation",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80948",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son clone mal fichu",
+   "tags": [
+    "literal"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80951",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} quand il sèche les cours",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} quand...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80953",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et sa réaction quand il est au centre de l'attention",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80956",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} qui se transforme en Pokémon",
+   "tags": [
+    "literal"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80992",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et sa vision d'un geste romantique",
+   "tags": [
+    "da-personal",
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et sa vision...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80993",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} littéralement en ce moment",
+   "tags": [
+    "da-personal",
+    "subjective"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80994",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son ennemi juré secret",
+   "tags": [
+    "nonhuman"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "80996",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son ami imaginaire",
+   "tags": [
+    "nonhuman"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "81029",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son moment le plus gênant",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "81042",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et sa première décision de président",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "81056",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et sa vision d'une bonne blague",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et sa vision...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "81059",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son pire ennemi",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "81084",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et la première chose qu'il fait après avoir gagné au loto",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "81087",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et sa vision du pire métier",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et sa vision...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "81088",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} qui fait diversion",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "81089",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et sa journée résumée",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "81352",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} infiltré dans un lycée",
+   "tags": [
+    "literal"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "81353",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} est toujours en train de penser à ça",
+   "tags": [
+    "nonhuman"
+   ],
+   "title": "{{PLAYER}} est...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "81450",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son plan secret pour plus tard",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "81455",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son obsession du moment",
+   "tags": [
+    "da-personal",
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "82092",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} si c'était un artiste de rue",
+   "tags": [
+    "odd"
+   ],
+   "title": "{{PLAYER}} si...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "82141",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} dirigerait cette secte",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "82143",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} au lycée",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "82548",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son souvenir le plus précieux",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "82656",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} dans le spectacle de l'école",
+   "tags": [
+    "literal"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "82659",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} qui se déhanche",
+   "tags": [
+    "da-spencer",
+    "literal"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "82696",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et sa vue quand il surfe sur le web",
+   "tags": [
+    "nonhuman"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "82697",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et sa routine beauté",
+   "tags": [
+    "nonhuman"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "82731",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} qui remue des hanches",
+   "tags": [
+    "literal"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "82769",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} à qui poussent des cheveux en tulipes",
+   "tags": [
+    "literal"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "82770",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} au magasin de clones",
+   "tags": [
+    "da-personal",
+    "literal"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "82774",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} est un ravioli maintenant",
+   "tags": [
+    "literal"
+   ],
+   "title": "{{PLAYER}} est...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "82829",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et sa descente dans la folie",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "82830",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et sa plus grosse erreur :)",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "82831",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et la bête, tra la la la la",
+   "tags": [
+    "literal"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "82832",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} pense à ça avant de s'endormir",
+   "tags": [
+    "nonhuman",
+    "odd"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "82833",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} fait ça quand personne regarde",
+   "tags": [],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "82835",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} aime ces deux choses exactement autant",
+   "tags": [
+    "nonhuman"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "82853",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} figurant dans son film préféré",
+   "tags": [
+    "da-personal"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "82858",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} est aux infos !",
+   "tags": [
+    "literal"
+   ],
+   "title": "{{PLAYER}} est...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "82901",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} a mis ça (??!) pour faire chic !??>?!",
+   "tags": [
+    "odd"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "82903",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} ne mettrait jamais les pieds ici",
+   "tags": [
+    "nonhuman"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "83001",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son ambiance générale",
+   "tags": [
+    "nonhuman"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "83004",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} sans surveillance",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "83005",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son fantasme ultime de collégien",
+   "tags": [
+    "nonhuman"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "83073",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} qui gâche ses vœux de génie pour des bêtises",
+   "tags": [
+    "da-personal",
+    "literal"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "83346",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} « enceinte », mais de plein de boulettes de viande",
+   "tags": [
+    "literal"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "83347",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} qui essaie d'exprimer un amour humain normal et sain",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "83348",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} ferait pipi sur place en voyant ça",
+   "tags": [
+    "nonhuman"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "83349",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} en mode pire modèle qui soit",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} en mode...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "83350",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} en mode.... patriote ???",
+   "tags": [
+    "odd"
+   ],
+   "title": "{{PLAYER}} en mode...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "83351",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} est la mascotte d'une marque de céréales premier prix",
+   "tags": [
+    "literal"
+   ],
+   "title": "{{PLAYER}} est...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "83352",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} quand on le pousse au milieu du cercle de danse",
+   "tags": [
+    "odd"
+   ],
+   "title": "{{PLAYER}} quand...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "83353",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et sa « collection secrète » à la cave",
+   "tags": [
+    "nonhuman"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "83354",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} ! n'entre pas, c'est plein de cauchemar",
+   "tags": [
+    "odd"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "83355",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}}, l'université : il y a tant à apprendre ici",
+   "tags": [
+    "odd"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "83356",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} est dans le pétriiiin pour celle-là. maman !!!",
+   "tags": [
+    "odd"
+   ],
+   "title": "{{PLAYER}} est...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "83357",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} regrettera ce moment toute sa vie",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "83358",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} serait « sportif » si c'était un sport",
+   "tags": [
+    "odd"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "83359",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} ouaaaah, t'es canon. ouah.",
+   "tags": [
+    "odd"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "83360",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} qui mange le truc le plus épicé qu'il supporte",
+   "tags": [
+    "odd"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "83448",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} passe un sale moment !",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "83450",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son ambition secrète",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "83451",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son dernier grand projet",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "83453",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} fait ça dans le noir",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "83454",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son moi en vacances",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "83455",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} ...ne fais pas ça !",
+   "tags": [
+    "odd"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "83456",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et sa troisième chose préférée",
+   "tags": [
+    "nonhuman"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "83659",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} a pris le contrôle de l'univers",
+   "tags": [
+    "odd"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "83660",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son tiroir à souvenirs chéris",
+   "tags": [
+    "nonhuman"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "83662",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} n'arrête pas de faire du breakdance",
+   "tags": [
+    "literal"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "83664",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} est passé du côté obscur ... omg",
+   "tags": [
+    "odd"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "83671",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} aux prises avec sa conscience",
+   "tags": [
+    "literal"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "83695",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} a bu dans le mauvais graal ! AHHG !!",
+   "tags": [
+    "literal"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "83734",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} qui grignote un petit grignotage",
+   "tags": [
+    "literal"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "83735",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son petit monde à lui :)",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "83738",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} n'a pas le droit d'entrer ! nooooon arrête",
+   "tags": [
+    "odd"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "83902",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} qui change les feuilles à la main pour la saison",
+   "tags": [
+    "da-personal",
+    "literal"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "84246",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} ne supporte pas ça",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "84248",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et sa routine du matin",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "84437",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et sa présence sur les réseaux",
+   "tags": [
+    "nonhuman"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "84438",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} soulève des gens-pizzas",
+   "tags": [
+    "da-personal",
+    "literal"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "84439",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} habillé pour la mauvaaaise météo",
+   "tags": [
+    "odd"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "84440",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} est un vampire qui brille maintenant",
+   "tags": [
+    "odd"
+   ],
+   "title": "{{PLAYER}} est...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "84696",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son meilleur pote, le cheval-monstre",
+   "tags": [
+    "da-personal",
+    "literal"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "84699",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et sa rage sans limites",
+   "tags": [
+    "literal"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "84701",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et le contenu de son portefeuille",
+   "tags": [
+    "nonhuman"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "84906",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et sa sauce préférée. il y en a partout.",
+   "tags": [
+    "nonhuman"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "85096",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} est en mode furie",
+   "tags": [
+    "da-personal"
+   ],
+   "title": "{{PLAYER}} est...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "85097",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} qui noie littéralement ses émotions dans la bouffe",
+   "tags": [
+    "da-personal",
+    "literal"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "85099",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} est en fait celui qui a exterminé les dinosaures",
+   "tags": [
+    "da-personal",
+    "literal"
+   ],
+   "title": "{{PLAYER}} est...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "85100",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} est l'iceberg qui a fait vous savez quoi",
+   "tags": [],
+   "title": "{{PLAYER}} est...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "85106",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} en marionnette de 1, rue Sésame",
+   "tags": [
+    "da-personal",
+    "literal"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "85146",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} qui trempe un orteil dans un trou noir",
+   "tags": [
+    "literal"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "85153",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et sa vue dans une boule de cristal",
+   "tags": [
+    "nonhuman"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "85625",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} qui crée son chef-d'œuvre",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "85629",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et sa maman qui profite de son dimanche",
+   "tags": [
+    "nonhuman"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "85673",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} qui ose tout avec ses boucles d'oreilles",
+   "tags": [
+    "literal"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "85677",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} qui s'endort sur le trapèze",
+   "tags": [
+    "literal"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "85686",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} qui fait des trucs secrets au grenier",
+   "tags": [
+    "odd"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "85689",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son cerveau rempli de bêtises",
+   "tags": [
+    "odd"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "85690",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et sa plus grande réussite à ce jour",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "85693",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et sa folle rencontre extraterrestre",
+   "tags": [
+    "odd"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "85723",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} à la boutique de souvenirs du zoo ??",
+   "tags": [
+    "literal"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "85725",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} qui chante avec les poules",
+   "tags": [
+    "literal"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "85909",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} se voit comme ça",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "85910",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} si c'était un char de carnaval",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} si...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "85911",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son talent particulier",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "85912",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} si c'était un candidat de télé-réalité amoureuse",
+   "tags": [],
+   "title": "{{PLAYER}} si...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "85914",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son rituel du matin",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "85980",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et sa seule chance de trouver le grand amour",
+   "tags": [
+    "da-personal"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "85982",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et la première chose qu'il voit au réveil",
+   "tags": [
+    "da-personal"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "85983",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et ce qu'il avait dans son casier au lycée",
+   "tags": [
+    "da-personal"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "85987",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} détesterait ces vacances",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "85999",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} est bien trop fier de ça",
+   "tags": [
+    "nonhuman"
+   ],
+   "title": "{{PLAYER}} est...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "86005",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} qui voit son vœu exaucé",
+   "tags": [
+    "subjective"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "86021",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} stresse à cause de ça",
+   "tags": [],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "86040",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et sa vision d'un mariage raté",
+   "tags": [
+    "da-personal"
+   ],
+   "title": "{{PLAYER}} et sa vision...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "86041",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} quand la caféine fait enfin effet",
+   "tags": [
+    "da-personal"
+   ],
+   "title": "{{PLAYER}} quand...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "86071",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} en mode petit rigolo",
+   "tags": [
+    "da-personal"
+   ],
+   "title": "{{PLAYER}} en mode...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "86072",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} si le voyage dans le temps existait",
+   "tags": [
+    "da-personal"
+   ],
+   "title": "{{PLAYER}} si...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "86073",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} peint par un artiste très chic",
+   "tags": [
+    "da-personal"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "86074",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} a du mal avec ça",
+   "tags": [
+    "da-personal"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "86075",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} quand les lumières se rallument en boîte",
+   "tags": [
+    "da-personal"
+   ],
+   "title": "{{PLAYER}} quand...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "86079",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} est le responsable des palourdes maintenant",
+   "tags": [
+    "da-personal"
+   ],
+   "title": "{{PLAYER}} est...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "86082",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} adorerait avoir ce jouet",
+   "tags": [
+    "da-personal"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "86114",
+   "isValid": "",
+   "joke": "Et oui, on a mis cette faute exprès pour t'agacer, Alan. Détends-toi un peu.",
+   "prompt": "{{PLAYER}} et le bazar sous son lît",
+   "tags": [
+    "da-personal",
+    "da-typo"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "86187",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} s'il était remonté n'importe comment",
+   "tags": [
+    "da-personal"
+   ],
+   "title": "{{PLAYER}} si...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "86190",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et sa vision de la grande cuisine",
+   "tags": [
+    "da-personal"
+   ],
+   "title": "{{PLAYER}} et sa vision...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "86196",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et ses pires cauchemars",
+   "tags": [
+    "da-personal"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "86202",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} trouve que c'est la pire invention de tous les temps",
+   "tags": [
+    "da-personal"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "86205",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} est littéralement magnétique",
+   "tags": [
+    "da-personal"
+   ],
+   "title": "{{PLAYER}} est...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "86210",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et ses mains qui font un drôle de sandwich",
+   "tags": [
+    "da-personal"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "86226",
+   "isValid": "",
+   "joke": "Eh oui, parfois il y a une faute dans la bonne réponse.",
+   "prompt": "{{PLAYER}} (tin tin tiiin) était l' assassin depuis le début !!!!",
+   "tags": [
+    "da-personal",
+    "da-typo"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "86329",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et sa rébellion d'ado",
+   "tags": [
+    "da-personal"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "86332",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son pacte avec le diable",
+   "tags": [
+    "da-personal"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "86334",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son héritage de famille maudit",
+   "tags": [
+    "da-personal"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "86335",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et sa vision d'un robot majordome sexy",
+   "tags": [
+    "da-personal"
+   ],
+   "title": "{{PLAYER}} et sa vision...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "86336",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et sa vision de la fin du monde",
+   "tags": [
+    "da-personal"
+   ],
+   "title": "{{PLAYER}} et sa vision...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "86338",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et ses pubs ciblées",
+   "tags": [
+    "da-personal"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "86369",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} quand le monstre qui pue l'attrape !!!!",
+   "tags": [],
+   "title": "{{PLAYER}} quand...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "86373",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et sa vision d'un t-shirt à cent euros",
+   "tags": [],
+   "title": "{{PLAYER}} et sa vision...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "86374",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et sa raison de sortir du lit",
+   "tags": [],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "86381",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son goûter pathétique",
+   "tags": [
+    "da-personal"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "86385",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et sa vision d'un rendez-vous de luxe",
+   "tags": [
+    "da-personal"
+   ],
+   "title": "{{PLAYER}} et sa vision...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "86387",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} en mode tout petit bébé qui a peuw",
+   "tags": [
+    "da-personal"
+   ],
+   "title": "{{PLAYER}} en mode...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "86389",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et sa dernière recherche Google",
+   "tags": [
+    "da-personal"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "86394",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} en mode impulsif !!",
+   "tags": [
+    "da-personal"
+   ],
+   "title": "{{PLAYER}} en mode...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "86401",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} quand il a 20 minutes de libre",
+   "tags": [
+    "da-personal"
+   ],
+   "title": "{{PLAYER}} quand...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "86402",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son idée pour améliorer les chèvres",
+   "tags": [
+    "da-personal"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "86403",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} quand il fait chaud chaud chaud dehors",
+   "tags": [
+    "da-personal"
+   ],
+   "title": "{{PLAYER}} quand...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "86405",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} quand il n'y a plus de café",
+   "tags": [
+    "da-personal"
+   ],
+   "title": "{{PLAYER}} quand...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "86408",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et sa vision du toboggan aquatique parfait",
+   "tags": [
+    "da-personal"
+   ],
+   "title": "{{PLAYER}} et sa vision...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "86409",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et sa vision du vrai bonheur",
+   "tags": [
+    "da-personal"
+   ],
+   "title": "{{PLAYER}} et sa vision...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "86417",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son idée contre le réchauffement climatique",
+   "tags": [
+    "da-personal"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "86418",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et sa vision d'un moyen de transport stylé",
+   "tags": [
+    "da-personal"
+   ],
+   "title": "{{PLAYER}} et sa vision...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "86419",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et son idée pour réparer le gouvernement",
+   "tags": [
+    "da-personal"
+   ],
+   "title": "{{PLAYER}} et...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "86420",
+   "isValid": "",
+   "joke": "Oui, c'est une faute. Grandis un peu !",
+   "prompt": "{{PLAYER}} qaund il aura 100 ans",
+   "tags": [
+    "da-personal",
+    "da-typo"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "86427",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} après n'avoir rien reçu du père Noël",
+   "tags": [
+    "da-personal"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "86428",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} ado dans les années 80",
+   "tags": [
+    "da-personal"
+   ],
+   "title": "{{PLAYER}}...",
+   "x": false
+  },
+  {
+   "altSpellings": [],
+   "id": "86431",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} en mode naissance",
+   "tags": [
+    "da-personal"
+   ],
+   "title": "{{PLAYER}} en mode...",
+   "x": true
+  },
+  {
+   "altSpellings": [],
+   "id": "86432",
+   "isValid": "",
+   "joke": null,
+   "prompt": "{{PLAYER}} et sa vision de l'ennui total",
+   "tags": [
+    "da-personal"
+   ],
+   "title": "{{PLAYER}} et sa vision...",
+   "x": false
+  }
+ ]
+}

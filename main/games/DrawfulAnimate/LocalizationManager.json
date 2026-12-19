@@ -1,0 +1,94 @@
+{
+    "table":{
+    "en": {
+        "BACK": "Retour",
+        "SELECT": "Sélectionner",
+        "SETTINGS_TITLE": "Paramètres",
+        
+        "AUDIO_VIDEO_CATEGORY": "Audio/Vidéo",
+        "CONTENT_CONTROL_CATEGORY": "Contrôle du contenu",
+        "ACCESSIBILITY_CATEGORY": "Accessibilité",
+        "GAMEPLAY_CATEGORY": "Jeu",
+
+        "VOLUME": "Volume général",
+        "VOLUME_DESCRIPTION": "Règle le volume général.",
+
+        "VOLUME_HOST": "Volume du présentateur",
+        "VOLUME_HOST_DESCRIPTION": "Règle le volume du présentateur.",
+
+        "VOLUME_SFX": "Volume des effets",
+        "VOLUME_SFX_DESCRIPTION": "Règle le volume des effets sonores.",
+
+        "VOLUME_MUSIC": "Volume de la musique",
+        "VOLUME_MUSIC_DESCRIPTION": "Règle le volume de la musique.",
+
+        "FULL_SCREEN": "Plein écran",
+        "FULL_SCREEN_DESCRIPTION": "Affiche le jeu en plein écran.",
+
+        "FAMILY_FRIENDLY": "Mode familial",
+        "FAMILY_FRIENDLY_DESCRIPTION": "ACTIVEZ pour éviter les contenus les plus provocants du jeu.",
+
+        "PLAYER_CONTENT_FILTERING": "Filtre de grossièretés",
+        "PLAYER_CONTENT_FILTERING_OFF_DESCRIPTION": "Toutes les saisies sont acceptées.",
+        "PLAYER_CONTENT_FILTERING_HATE_SPEECH_DESCRIPTION": "Les saisies contenant des propos haineux sont refusées. Les grossièretés sont acceptées.",
+        "PLAYER_CONTENT_FILTERING_PROFANITY_DESCRIPTION": "Les saisies contenant des propos haineux ou des grossièretés sont refusées.",
+        "PLAYER_CONTENT_FILTERING_OFF": "Désactivé",
+        "PLAYER_CONTENT_FILTERING_HATE_SPEECH": "Modéré",
+        "PLAYER_CONTENT_FILTERING_PROFANITY": "Strict",
+
+        "MODERATION": "Modération",
+        "MODERATION_DESCRIPTION": "Permet à des modérateurs d'accepter ou de refuser les saisies. Ils se connectent sur mod.jackbox.tv.",
+        "MODERATION_PASSWORD": "Mot de passe des modérateurs",
+
+        "FILTER_US_CENTRIC": "Filtrer les contenus très américains",
+        "FILTER_US_CENTRIC_DESCRIPTION": "Réduit le nombre de questions centrées sur les États-Unis.",
+
+        "FILTER_PLAYERNAME": "Filtrer les questions avec noms de joueurs",
+        "FILTER_PLAYERNAME_DESCRIPTION": "Retire les questions qui utilisent le nom des joueurs.",
+
+        "SUBTITLES": "Sous-titres",
+        "SUBTITLES_DESCRIPTION": "Affiche les sous-titres à l'écran.",
+
+        "MOTION_SENSITIVITY": "Sensibilité aux mouvements",
+        "MOTION_SENSITIVITY_DESCRIPTION": "Réduit les animations des arrière-plans.",
+
+        "NO_TIMERS": "Sans chrono",
+        "NO_TIMERS_DESCRIPTION": "Désactive les chronos quand c'est possible. Le jeu attend que tous les joueurs aient répondu.",
+
+        "EXTENDED_TIMERS": "Chronos allongés",
+        "EXTENDED_TIMERS_DESCRIPTION": "Active des chronos très longs. Conseillé uniquement pour les parties diffusées en direct.",
+
+        "AUDIENCE_MODE": "Public",
+        "AUDIENCE_MODE_DESCRIPTION": "ACTIVEZ pour que des non-joueurs puissent rejoindre la partie et l'influencer.",
+
+        "SKIP_TUTORIALS": "Passer les tutoriels",
+        "SKIP_TUTORIALS_DESCRIPTION": "Passe les tutoriels.",
+        
+        "POSTGAME_SHARING": "Partage d'après-partie",
+        "POSTGAME_SHARING_DESCRIPTION": "Permet aux joueurs de partager, s'ils le souhaitent, leurs réponses et leurs scores sur les réseaux sociaux.",
+
+        "PASSWORD_PROTECTED": "Partie protégée",
+        "PASSWORD_PROTECTED_DESCRIPTION": "Génère un mot de passe à saisir pour rejoindre la partie.",
+        "PASSWORD_PROTECTED_LABEL": "Mot de passe de la partie",
+
+        "TWITCH_REQUIRED": "Twitch obligatoire",
+        "TWITCH_REQUIRED_DESCRIPTION": "Les joueurs doivent être connectés à Twitch.",
+
+        "START_GAMEPAD": "Lancer uniquement à la manette",
+        "START_GAMEPAD_DESCRIPTION": "La partie se lance avec la manette, pas depuis les appareils des joueurs.",
+
+        "HIDE_ROOM_CODE": "Code de la salle masquable",
+        "HIDE_ROOM_CODE_DESCRIPTION": "Permet de masquer le code de la salle à l'écran.",
+
+        "ALLOW_PLAYER_CONTENT_ON_SCREEN": "Réponses des joueurs à l'écran",
+        "ALLOW_PLAYER_CONTENT_ON_SCREEN_DESCRIPTION": "Les joueurs écrivent leurs propres questions, et leurs textes peuvent s'afficher à l'écran.",
+
+        "MAX_PLAYERS": "Joueurs max.",
+        "MAX_PLAYERS_DESCRIPTION": "Nombre de joueurs pouvant rejoindre la partie avant que les suivants passent dans le public.",
+        
+        "SETTINGS_WARNING_MENU": "",
+        "SETTINGS_WARNING_LOBBY": "Certains paramètres ne peuvent plus être modifiés une fois la salle créée.",
+        "SETTINGS_WARNING_PAUSE": "Certains paramètres ne peuvent plus être modifiés une fois la partie commencée."
+    }
+    }
+}
