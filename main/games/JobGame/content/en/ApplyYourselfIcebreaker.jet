@@ -639,7 +639,7 @@
     {
       "id": "76502",
       "isValid": "",
-      "prompt": "Quel est l'age requis pour regarder le film de votre vie, et pourquoi ?",
+      "prompt": "Quel est l'âge requis pour regarder le film de votre vie, et pourquoi ?",
       "x": true
     },
     {
@@ -1023,7 +1023,7 @@
     {
       "id": "76740",
       "isValid": "",
-      "prompt": "Quelle serait une première phrase bizarre qu'un bambim peut dire ?",
+      "prompt": "Quelle serait une première phrase bizarre qu'un bambin peut dire ?",
       "x": false
     },
     {
@@ -1437,7 +1437,7 @@
     {
       "id": "77694",
       "isValid": "",
-      "prompt": "Qu'est-ce que vous diriez certainement dans votre discours de remerciement d'un diplome ?",
+      "prompt": "Qu'est-ce que vous diriez certainement dans votre discours de remerciement d'un diplôme ?",
       "x": false
     },
     {
@@ -2103,7 +2103,7 @@
     {
       "id": "79292",
       "isValid": "",
-      "prompt": "Quel événement plausible pourrait vous arriver qui vous fdonnerait envie d'ouvrir une bouteille de champagne ?",
+      "prompt": "Quel événement plausible pourrait vous arriver qui vous donnerait envie d'ouvrir une bouteille de champagne ?",
       "x": true
     },
     {
@@ -2673,7 +2673,7 @@
     {
       "id": "81138",
       "isValid": "",
-      "prompt": "Quelle est votre commande de restauration rapide préférée ? Des détails s'il vous plait !",
+      "prompt": "Quelle est votre commande de restauration rapide préférée ? Des détails s'il vous plaît !",
       "x": false
     },
     {

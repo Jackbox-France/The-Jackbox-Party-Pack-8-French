@@ -57,7 +57,7 @@
   {
    "id": "80691",
    "isValid": "",
-   "prompt": "{{BLANK}} It.",
+   "prompt": "{{BLANK}}, c'est tout.",
    "x": false
   },
   {
@@ -69,7 +69,7 @@
   {
    "id": "80693",
    "isValid": "",
-   "prompt": "Inspire {{BLANK}}.",
+   "prompt": "Inspirez {{BLANK}}.",
    "x": false
   },
   {
@@ -327,7 +327,7 @@
   {
    "id": "82862",
    "isValid": "",
-   "prompt": "Right here. Right {{BLANK}}.",
+   "prompt": "Ici. Maintenant. {{BLANK}}.",
    "x": false
   },
   {
@@ -357,7 +357,7 @@
   {
    "id": "82870",
    "isValid": "",
-   "prompt": "Ne te fache pas, deviens {{BLANK}}.",
+   "prompt": "Ne te fâche pas, deviens {{BLANK}}.",
    "x": false
   },
   {
@@ -429,7 +429,7 @@
   {
    "id": "83396",
    "isValid": "",
-   "prompt": "N'arrète jamais {{BLANK}}.",
+   "prompt": "N'arrête jamais {{BLANK}}.",
    "x": false
   },
   {
@@ -441,7 +441,7 @@
   {
    "id": "83398",
    "isValid": "",
-   "prompt": "Quatre-vingt pourcents du succès est {{BLANK}}.",
+   "prompt": "Quatre-vingt pour cent du succès est {{BLANK}}.",
    "x": false
   },
   {
@@ -645,7 +645,7 @@
   {
    "id": "84970",
    "isValid": "",
-   "prompt": "Tu n'es j'amais trop {{BLANK}}.",
+   "prompt": "Tu n'es jamais trop {{BLANK}}.",
    "x": false
   },
   {

@@ -87,7 +87,7 @@
   {
    "id": "76195",
    "isValid": "",
-   "phrase": "N'en faisez pas une affaire fédérale",
+   "phrase": "N'en faites pas une affaire fédérale",
    "x": false
   },
   {
@@ -273,7 +273,7 @@
   {
    "id": "76381",
    "isValid": "",
-   "phrase": "La soft drink est gratuite avec chaque repas en réduction",
+   "phrase": "Le soda est gratuit avec chaque repas en réduction",
    "x": false
   },
   {
@@ -603,7 +603,7 @@
   {
    "id": "79574",
    "isValid": "",
-   "phrase": "Non, tu le gardes. J'en ai quelques uns dans le monster truck",
+   "phrase": "Non, tu le gardes. J'en ai quelques-uns dans le monster truck",
    "x": false
   },
   {
@@ -2335,6 +2335,12 @@
    "x": false
   },
   {
+   "id": "81987",
+   "isValid": "",
+   "phrase": "Regardez-moi M. Je-Me-Souviens-Encore-De-Mes-Cours-De-Sixième ! Grandis un peu",
+   "x": false
+  },
+  {
    "id": "81988",
    "isValid": "",
    "phrase": "Ma jalousie est normale et rationnelle, et ne m'ébranlera pas de l'intérieur.",
@@ -2374,6 +2380,12 @@
    "id": "82027",
    "isValid": "",
    "phrase": "Yo, gars, je ne suis pas flatulent, c'est tous ces félins là-haut.",
+   "x": false
+  },
+  {
+   "id": "82029",
+   "isValid": "",
+   "phrase": "Salut, mon brave ! Splendide journée pour un bon vieux pugilat, hein ?",
    "x": false
   },
   {
@@ -3351,7 +3363,7 @@
   {
    "id": "84376",
    "isValid": "",
-   "phrase": "fruits, vegetables, grains: these are the demons i must slay",
+   "phrase": "fruits, légumes, céréales : voilà les démons que je dois terrasser",
    "x": false
   },
   {
