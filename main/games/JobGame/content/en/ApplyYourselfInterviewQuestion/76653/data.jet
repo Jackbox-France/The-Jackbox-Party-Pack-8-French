@@ -1,0 +1,36 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasQuestionAudio"
+  },
+  {
+   "t": "A",
+   "v": "question",
+   "n": "QuestionAudio",
+   "s": "Nommé \"Meilleur {{BLANK}}\" par {{BLANK}} Magazine"
+  },
+  {
+   "t": "S",
+   "v": "Nommé \"Meilleur {{BLANK}}\" par {{BLANK}} Magazine",
+   "n": "QuestionText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasRound3HeaderAudio"
+  },
+  {
+   "t": "A",
+   "v": "round3Header",
+   "n": "Round3HeaderAudio",
+   "s": "Accolades"
+  },
+  {
+   "t": "S",
+   "v": "Récompenses",
+   "n": "Round3HeaderText"
+  }
+ ]
+}

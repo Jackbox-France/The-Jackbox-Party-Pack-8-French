@@ -1,0 +1,35 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasQuestionAudio"
+  },
+  {
+   "t": "A",
+   "v": "question",
+   "n": "QuestionAudio",
+   "s": "C'est le jour \"opposé\" (tout le monde inverse ses rôles), et maintenant VOUS ÊTES le patron. Quel est votre premier décret ?"
+  },
+  {
+   "t": "S",
+   "v": "C'est le jour \"opposé\" (tout le monde inverse ses rôles), et maintenant VOUS ÊTES le patron. Quel est votre premier décret ?",
+   "n": "QuestionText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasRound3HeaderAudio"
+  },
+  {
+   "t": "A",
+   "v": "round3Header",
+   "n": "Round3HeaderAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Round3HeaderText"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasQuestionAudio"
+  },
+  {
+   "t": "A",
+   "v": "question",
+   "n": "QuestionAudio",
+   "s": "Préfère être en payé en {{BLANK}}\n\nDoit travailler à côté de {{BLANK}}"
+  },
+  {
+   "t": "S",
+   "v": "Préfère être en payé en {{BLANK}}\n\nDoit travailler à côté de {{BLANK}}",
+   "n": "QuestionText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasRound3HeaderAudio"
+  },
+  {
+   "t": "A",
+   "v": "round3Header",
+   "n": "Round3HeaderAudio",
+   "s": "Additional Demands"
+  },
+  {
+   "t": "S",
+   "v": "Exigences supplémentaires",
+   "n": "Round3HeaderText"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasQuestionAudio"
+  },
+  {
+   "t": "A",
+   "v": "question",
+   "n": "QuestionAudio",
+   "s": "A travaillé chez {{BLANK}} Inc.\n\nAgent en chef de/du {{BLANK}}"
+  },
+  {
+   "t": "S",
+   "v": "A travaillé chez {{BLANK}} Inc.\n\nAgent en chef de/du {{BLANK}}",
+   "n": "QuestionText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasRound3HeaderAudio"
+  },
+  {
+   "t": "A",
+   "v": "round3Header",
+   "n": "Round3HeaderAudio",
+   "s": "Former Employer"
+  },
+  {
+   "t": "S",
+   "v": "Ancien employeur",
+   "n": "Round3HeaderText"
+  }
+ ]
+}

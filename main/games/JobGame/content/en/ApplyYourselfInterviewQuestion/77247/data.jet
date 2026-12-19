@@ -1,0 +1,35 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasQuestionAudio"
+  },
+  {
+   "t": "A",
+   "v": "question",
+   "n": "QuestionAudio",
+   "s": "Baptiste, le clown du bureau, a volé tous les papiers toilettes dans les toilettes. Que faites-vous quand vous devez... vous savez quoi ?"
+  },
+  {
+   "t": "S",
+   "v": "Baptiste, le clown du bureau, a volé tous les papiers toilettes dans les toilettes. Que faites-vous quand vous devez... vous savez quoi ?",
+   "n": "QuestionText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasRound3HeaderAudio"
+  },
+  {
+   "t": "A",
+   "v": "round3Header",
+   "n": "Round3HeaderAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Round3HeaderText"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasQuestionAudio"
+  },
+  {
+   "t": "A",
+   "v": "question",
+   "n": "QuestionAudio",
+   "s": "A vendu le plus {{BLANK}} pour les {{BLANK}} Scouts"
+  },
+  {
+   "t": "S",
+   "v": "A vendu le plus {{BLANK}} pour les {{BLANK}} Scouts",
+   "n": "QuestionText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasRound3HeaderAudio"
+  },
+  {
+   "t": "A",
+   "v": "round3Header",
+   "n": "Round3HeaderAudio",
+   "s": "Volunteer Work"
+  },
+  {
+   "t": "S",
+   "v": "Bénévolat",
+   "n": "Round3HeaderText"
+  }
+ ]
+}

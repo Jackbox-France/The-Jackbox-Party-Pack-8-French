@@ -1,0 +1,36 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasQuestionAudio"
+  },
+  {
+   "t": "A",
+   "v": "question",
+   "n": "QuestionAudio",
+   "s": "Maîtrise de {{BLANK}} et {{BLANK}}"
+  },
+  {
+   "t": "S",
+   "v": "Maîtrise de {{BLANK}} et {{BLANK}}",
+   "n": "QuestionText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasRound3HeaderAudio"
+  },
+  {
+   "t": "A",
+   "v": "round3Header",
+   "n": "Round3HeaderAudio",
+   "s": "Relevant Skills"
+  },
+  {
+   "t": "S",
+   "v": "Compétences clés",
+   "n": "Round3HeaderText"
+  }
+ ]
+}

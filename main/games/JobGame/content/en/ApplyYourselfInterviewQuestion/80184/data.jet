@@ -1,0 +1,35 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasQuestionAudio"
+  },
+  {
+   "t": "A",
+   "v": "question",
+   "n": "QuestionAudio",
+   "s": "Vous vous plaignez de votre manager lorsque vous levez les yeux et que vous le voyez vous regarder. Comment faites-vous pour ne pas vous faire virer ?"
+  },
+  {
+   "t": "S",
+   "v": "Vous vous plaignez de votre manager lorsque vous levez les yeux et que vous le voyez vous regarder. Comment faites-vous pour ne pas vous faire virer ?",
+   "n": "QuestionText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasRound3HeaderAudio"
+  },
+  {
+   "t": "A",
+   "v": "round3Header",
+   "n": "Round3HeaderAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Round3HeaderText"
+  }
+ ]
+}

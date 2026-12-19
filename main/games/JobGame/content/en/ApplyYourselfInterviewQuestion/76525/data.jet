@@ -1,0 +1,35 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasQuestionAudio"
+  },
+  {
+   "t": "A",
+   "v": "question",
+   "n": "QuestionAudio",
+   "s": "C'est la soirée karaoké d'entreprise ! La présence et le chant sont obligatoires. Quel est le nom de ta chanson préférée ?"
+  },
+  {
+   "t": "S",
+   "v": "C'est la soirée karaoké d'entreprise ! La présence et le chant sont obligatoires. Quel est le nom de ta chanson préférée ?",
+   "n": "QuestionText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasRound3HeaderAudio"
+  },
+  {
+   "t": "A",
+   "v": "round3Header",
+   "n": "Round3HeaderAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Round3HeaderText"
+  }
+ ]
+}

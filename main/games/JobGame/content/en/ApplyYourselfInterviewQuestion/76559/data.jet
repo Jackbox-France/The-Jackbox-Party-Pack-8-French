@@ -1,0 +1,36 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasQuestionAudio"
+  },
+  {
+   "t": "A",
+   "v": "question",
+   "n": "QuestionAudio",
+   "s": "Appelez s'il vous plaît:\nProfesseur {{BLANK}}\n\nS'il vous plaît NE PAS appeler:\n{{BLANK}} Johnson"
+  },
+  {
+   "t": "S",
+   "v": "Appelez s'il vous plaît:\nProfesseur {{BLANK}}\n\nS'il vous plaît NE PAS appeler:\n{{BLANK}} Johnson",
+   "n": "QuestionText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasRound3HeaderAudio"
+  },
+  {
+   "t": "A",
+   "v": "round3Header",
+   "n": "Round3HeaderAudio",
+   "s": "References"
+  },
+  {
+   "t": "S",
+   "v": "Références",
+   "n": "Round3HeaderText"
+  }
+ ]
+}

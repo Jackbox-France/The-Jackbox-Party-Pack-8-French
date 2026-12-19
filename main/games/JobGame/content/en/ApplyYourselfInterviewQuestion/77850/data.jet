@@ -1,0 +1,35 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasQuestionAudio"
+  },
+  {
+   "t": "A",
+   "v": "question",
+   "n": "QuestionAudio",
+   "s": "Tout le monde parle d'une émission de télévision que vous n'avez jamais vue. Vite, dis quelque chose de perspicace à propos de l'épisode d'hier soir !"
+  },
+  {
+   "t": "S",
+   "v": "Tout le monde parle d'une émission de télévision que vous n'avez jamais vue. Vite, dis quelque chose de perspicace à propos de l'épisode d'hier soir !",
+   "n": "QuestionText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasRound3HeaderAudio"
+  },
+  {
+   "t": "A",
+   "v": "round3Header",
+   "n": "Round3HeaderAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Round3HeaderText"
+  }
+ ]
+}

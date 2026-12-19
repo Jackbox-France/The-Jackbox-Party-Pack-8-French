@@ -1,0 +1,36 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasQuestionAudio"
+  },
+  {
+   "t": "A",
+   "v": "question",
+   "n": "QuestionAudio",
+   "s": "A joué le rôle de \"{{BLANK}}\" dans [i]{{BLANK}} la comédie musicale ![/i]"
+  },
+  {
+   "t": "S",
+   "v": "A joué le rôle de \"{{BLANK}}\" dans [i]{{BLANK}} la comédie musicale ![/i]",
+   "n": "QuestionText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasRound3HeaderAudio"
+  },
+  {
+   "t": "A",
+   "v": "round3Header",
+   "n": "Round3HeaderAudio",
+   "s": "Performing Arts"
+  },
+  {
+   "t": "S",
+   "v": "Arts du spectacle",
+   "n": "Round3HeaderText"
+  }
+ ]
+}

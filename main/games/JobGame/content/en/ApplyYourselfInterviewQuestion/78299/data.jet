@@ -1,0 +1,36 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasQuestionAudio"
+  },
+  {
+   "t": "A",
+   "v": "question",
+   "n": "QuestionAudio",
+   "s": "Médaille de {{BLANK}} pour l'héroïque {{BLANK}}"
+  },
+  {
+   "t": "S",
+   "v": "Médaille de {{BLANK}} pour l'héroïque {{BLANK}}",
+   "n": "QuestionText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasRound3HeaderAudio"
+  },
+  {
+   "t": "A",
+   "v": "round3Header",
+   "n": "Round3HeaderAudio",
+   "s": "Honors"
+  },
+  {
+   "t": "S",
+   "v": "Distinctions",
+   "n": "Round3HeaderText"
+  }
+ ]
+}

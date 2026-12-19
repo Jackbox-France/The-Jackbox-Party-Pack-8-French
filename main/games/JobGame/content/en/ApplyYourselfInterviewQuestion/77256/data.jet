@@ -1,0 +1,35 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasQuestionAudio"
+  },
+  {
+   "t": "A",
+   "v": "question",
+   "n": "QuestionAudio",
+   "s": "Pouvez-vous garder un secret ? Nous avons beaucoup d'informations protégées. Que faudrait-il pour que vous avouez tout à quelqu'un d'autre ?"
+  },
+  {
+   "t": "S",
+   "v": "Pouvez-vous garder un secret ? Nous avons beaucoup d'informations protégées. Que faudrait-il pour que vous avouez tout à quelqu'un d'autre ?",
+   "n": "QuestionText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasRound3HeaderAudio"
+  },
+  {
+   "t": "A",
+   "v": "round3Header",
+   "n": "Round3HeaderAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Round3HeaderText"
+  }
+ ]
+}

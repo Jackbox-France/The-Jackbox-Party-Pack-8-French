@@ -1,0 +1,35 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasQuestionAudio"
+  },
+  {
+   "t": "A",
+   "v": "question",
+   "n": "QuestionAudio",
+   "s": "Kévin fait le tour pour voir si quelqu'un veut faire une soirée après le travail. Que faites-vous pour l'éviter ?"
+  },
+  {
+   "t": "S",
+   "v": "Kévin fait le tour pour voir si quelqu'un veut faire une soirée après le travail. Que faites-vous pour l'éviter ?",
+   "n": "QuestionText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasRound3HeaderAudio"
+  },
+  {
+   "t": "A",
+   "v": "round3Header",
+   "n": "Round3HeaderAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Round3HeaderText"
+  }
+ ]
+}

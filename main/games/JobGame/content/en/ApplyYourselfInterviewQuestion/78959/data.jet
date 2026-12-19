@@ -1,0 +1,35 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasQuestionAudio"
+  },
+  {
+   "t": "A",
+   "v": "question",
+   "n": "QuestionAudio",
+   "s": "Vous avez trop dormi après une nuit de bowling extrême. Votre patron vous appelle et vous demande pourquoi vous êtes en retard. Que leur dites-vous ?"
+  },
+  {
+   "t": "S",
+   "v": "Vous avez trop dormi après une nuit de bowling extrême. Votre patron vous appelle et vous demande pourquoi vous êtes en retard. Que leur dites-vous ?",
+   "n": "QuestionText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasRound3HeaderAudio"
+  },
+  {
+   "t": "A",
+   "v": "round3Header",
+   "n": "Round3HeaderAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Round3HeaderText"
+  }
+ ]
+}

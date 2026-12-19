@@ -1,0 +1,36 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasQuestionAudio"
+  },
+  {
+   "t": "A",
+   "v": "question",
+   "n": "QuestionAudio",
+   "s": "Assistant du professeur {{BLANK}}\n\nA l'école des Beaux {{BLANK}}"
+  },
+  {
+   "t": "S",
+   "v": "Assistant du professeur {{BLANK}}\n\nA l'école des Beaux {{BLANK}}",
+   "n": "QuestionText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasRound3HeaderAudio"
+  },
+  {
+   "t": "A",
+   "v": "round3Header",
+   "n": "Round3HeaderAudio",
+   "s": "Assistant Teacher"
+  },
+  {
+   "t": "S",
+   "v": "Assistant pédagogique",
+   "n": "Round3HeaderText"
+  }
+ ]
+}

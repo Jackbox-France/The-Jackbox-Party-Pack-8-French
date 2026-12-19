@@ -1,0 +1,36 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasQuestionAudio"
+  },
+  {
+   "t": "A",
+   "v": "question",
+   "n": "QuestionAudio",
+   "s": "Membre de la Société {{BLANK}}\n\nProfessionnel {{BLANK}}"
+  },
+  {
+   "t": "S",
+   "v": "Membre de la Société {{BLANK}}\n\nProfessionnel {{BLANK}}",
+   "n": "QuestionText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasRound3HeaderAudio"
+  },
+  {
+   "t": "A",
+   "v": "round3Header",
+   "n": "Round3HeaderAudio",
+   "s": "Personal Accomplishments"
+  },
+  {
+   "t": "S",
+   "v": "Réussites personnelles",
+   "n": "Round3HeaderText"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasQuestionAudio"
+  },
+  {
+   "t": "A",
+   "v": "question",
+   "n": "QuestionAudio",
+   "s": "{{BLANK}} Certifié par l'American {{BLANK}} Society"
+  },
+  {
+   "t": "S",
+   "v": "{{BLANK}} Certifié par l'American {{BLANK}} Society",
+   "n": "QuestionText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasRound3HeaderAudio"
+  },
+  {
+   "t": "A",
+   "v": "round3Header",
+   "n": "Round3HeaderAudio",
+   "s": "Special Skills"
+  },
+  {
+   "t": "S",
+   "v": "Compétences particulières",
+   "n": "Round3HeaderText"
+  }
+ ]
+}

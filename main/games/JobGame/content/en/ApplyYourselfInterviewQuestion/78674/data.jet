@@ -1,0 +1,36 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasQuestionAudio"
+  },
+  {
+   "t": "A",
+   "v": "question",
+   "n": "QuestionAudio",
+   "s": "A inventé {{BLANK}}\nA arrêté {{BLANK}}"
+  },
+  {
+   "t": "S",
+   "v": "A inventé {{BLANK}}\nA arrêté {{BLANK}}",
+   "n": "QuestionText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasRound3HeaderAudio"
+  },
+  {
+   "t": "A",
+   "v": "round3Header",
+   "n": "Round3HeaderAudio",
+   "s": "Innovation"
+  },
+  {
+   "t": "S",
+   "v": "Innovation",
+   "n": "Round3HeaderText"
+  }
+ ]
+}

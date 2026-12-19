@@ -1,0 +1,35 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasQuestionAudio"
+  },
+  {
+   "t": "A",
+   "v": "question",
+   "n": "QuestionAudio",
+   "s": "Votre manager vous a donné la voiture de la société pour le week-end et vous l'avez totalement détruite. Qu'est ce que vous faites après?"
+  },
+  {
+   "t": "S",
+   "v": "Votre manager vous a donné la voiture de la société pour le week-end et vous l'avez totalement détruite. Qu'est ce que vous faites après?",
+   "n": "QuestionText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasRound3HeaderAudio"
+  },
+  {
+   "t": "A",
+   "v": "round3Header",
+   "n": "Round3HeaderAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Round3HeaderText"
+  }
+ ]
+}
