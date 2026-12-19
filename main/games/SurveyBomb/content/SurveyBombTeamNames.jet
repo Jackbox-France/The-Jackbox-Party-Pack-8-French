@@ -28,7 +28,7 @@
      "name" : "Burger et frites"
   },
   {
-     "name" : "Gang des Mains Tendues"
+     "name" : "Les Mains Tendues"
   },
   {
      "name" : "Les Wannabes"
@@ -43,7 +43,7 @@
      "name" : "Équipe Rien de spécial"
   },
   {
-     "name" : "Team Ahooga"
+     "name" : "Les Klaxons Fous"
   },
   {
      "name" : "Les ennemis jurés"
@@ -52,16 +52,16 @@
      "name" : "Créatures rampantes"
   },
   {
-     "name" : "Team Vengeance"
+     "name" : "Les Vengeurs"
   },
   {
-     "name" : "Team Pellicules"
+     "name" : "Les Pellicules"
   },
   {
      "name" : "Nous on s'amuse"
   },
   {
-     "name" : "Team Baratin"
+     "name" : "Les Baratineurs"
   },
   {
      "name" : "Allemands"
@@ -73,7 +73,7 @@
      "name" : "Les petites princesses"
   },
   {
-     "name" : "2 Hot 2 Handle"
+     "name" : "Trop chauds pour vous"
   },
   {
      "name" : "Phillipe Etchebest"
@@ -97,7 +97,7 @@
      "name" : "Petits joueurs"
   },
   {
-     "name" : "Team Youpi !"
+     "name" : "Les Youpi !"
   },
   {
      "name" : "Avoine à l'ancienne"
@@ -106,13 +106,13 @@
      "name" : "On abandonne"
   },
   {
-     "name" : "Team Musique d'ascenseur"
+     "name" : "Les Musiques d'ascenseur"
   },
   {
      "name" : "Chats effrayés"
   },
   {
-     "name" : "Team Ouh La La"
+     "name" : "Les Oh là là"
   },
   {
      "name" : "Pain sans fin"
@@ -121,7 +121,7 @@
      "name" : "Bande de gogos"
   },
   {
-     "name" : "Team Va Va Voom"
+     "name" : "Les Charmeurs"
   },
   {
      "name" : "Chirurgiens du cerveau"
@@ -130,7 +130,7 @@
      "name" : "Les Oh Non"
   },
   {
-     "name" : "Les téléphones Flip"
+     "name" : "Les Téléphones à clapet"
   },
   {
      "name" : "Équipe Miranda"
@@ -145,13 +145,13 @@
      "name" : "Télévendeurs"
   },
   {
-     "name" : "Les Onion Rings"
+     "name" : "Les Rondelles d'oignon"
   },
   {
      "name" : "Les Hausseurs d'épaules"
   },
   {
-     "name" : "Team Tricheurs"
+     "name" : "Les Tricheurs"
   },
   {
      "name" : "Les Marguerites"
@@ -172,10 +172,10 @@
      "name" : "Les serpents du tonnerre"
   },
   {
-     "name" : "Dr Funky et ses amis"
+     "name" : "Docteur Funk et ses amis"
   },
   {
-     "name" : "Team Try Hard"
+     "name" : "Les Gros Forceurs"
   },
   {
      "name" : "Les stagiaires non rémunérés"
@@ -214,13 +214,13 @@
      "name" : "Plat de tortellinis"
   },
   {
-     "name" : "Les Bros profonds"
+     "name" : "Les Philosophes du dimanche"
   },
   {
      "name" : "Les méchants moustachus"
   },
   {
-     "name" : "Team Pocket"
+     "name" : "L'Équipe de poche"
   },
   {
      "name" : "La troupe des amis"
@@ -232,7 +232,7 @@
      "name" : "Festival du homard"
   },
   {
-     "name" : "Team Viande"
+     "name" : "Les Viandards"
   },
   {
      "name" : "Les Foufous des Nouilles"
@@ -256,7 +256,7 @@
      "name" : "Les copains aux beaux cheveux"
   },
   {
-     "name" : "Team Flunch"
+     "name" : "Les Rois du Flunch"
   },
   {
      "name" : "AUCUN GARÇON AUTORISE"
@@ -277,7 +277,7 @@
      "name" : "A fait caca le plus récemment"
   },
   {
-     "name" : "Une bande de NERDS"
+     "name" : "Une bande de geeks"
   },
   {
      "name" : "Amoureux des insectes"
@@ -295,7 +295,7 @@
      "name" : "N'a pas écrit de nom"
   },
   {
-     "name" : "Les Managers de la Fille"
+     "name" : "Les Patronnes"
   },
   {
      "name" : "On spoil les films"
@@ -316,7 +316,7 @@
      "name" : "Les Oncles"
   },
   {
-     "name" : "Team Monocle"
+     "name" : "Les Monocles"
   },
   {
      "name" : "Les copines de maman"
@@ -325,7 +325,7 @@
      "name" : "Pas de grands lecteurs"
   },
   {
-     "name" : "Team Smartz"
+     "name" : "Les Petits Génies"
   },
   {
      "name" : "Cabine 347"
@@ -343,7 +343,7 @@
      "name" : "Oublié un nom"
   },
   {
-     "name" : "U Up 2 Cave"
+     "name" : "Tu dors, Cro-Magnon ?"
   },
   {
      "name" : "Les Dames Roses"
@@ -352,7 +352,7 @@
      "name" : "Nom générique d'équipe"
   },
   {
-     "name" : "Team Capybara"
+     "name" : "Les Capybaras"
   },
   {
      "name" : "Soirée parents-professeurs"
@@ -379,7 +379,7 @@
      "name" : "La classe de Mme Gremlik"
   },
   {
-     "name" : "Team HEIN ?!"
+     "name" : "Les Hein ?!"
   },
   {
      "name" : "Des Pandas"
@@ -394,13 +394,13 @@
      "name" : "Toi plus Moi plus Lui"
   },
   {
-     "name" : "Team Beurre"
+     "name" : "Les Beurrés"
   },
   {
      "name" : "Alliance des apiculteurs"
   },
   {
-     "name" : "Team Soupe chaude"
+     "name" : "La Soupe bien chaude"
   },
   {
      "name" : "Équipe de sondage olympique"
@@ -409,7 +409,7 @@
      "name" : "Les Corbeaux ! AHHH !!!"
   },
   {
-     "name" : "Team Pâtes crues"
+     "name" : "Les Pâtes crues"
   },
   {
      "name" : "Mouettes glorieuses"
@@ -448,13 +448,13 @@
      "name" : "Les scouts marins"
   },
   {
-     "name" : "[REDACTED]"
+     "name" : "[CENSURÉ]"
   },
   {
      "name" : "Fans de Word Spud"
   },
   {
-     "name" : "Hashtag Slayqueens"
+     "name" : "Les Reines du style"
   },
   {
      "name" : "Les chemises froissées"
@@ -484,7 +484,7 @@
      "name" : "Les ornithologues branchés"
   },
   {
-     "name" : "Team Pizza Escargots"
+     "name" : "Les Tapenades"
   },
   {
      "name" : "Les Ennemis de Papy"
@@ -499,10 +499,10 @@
      "name" : "Tango des Mangos"
   },
   {
-     "name" : "Team Margarita"
+     "name" : "Les Ginette"
   },
   {
-     "name" : "Les Criminels Victoriens"
+     "name" : "Les Malfaiteurs victoriens"
   }
  ]
 }
