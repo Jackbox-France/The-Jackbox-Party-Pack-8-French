@@ -9,11 +9,11 @@
    "t": "A",
    "v": "question",
    "n": "QuestionAudio",
-   "s": "Pourquoi avez-vous quitté votre ancien métier ?"
+   "s": "Pourquoi avez-vous quitté votre ancien emploi ?"
   },
   {
    "t": "S",
-   "v": "Pourquoi avez-vous quitté votre ancien métier ?",
+   "v": "Pourquoi avez-vous quitté votre ancien emploi ?",
    "n": "QuestionText"
   },
   {

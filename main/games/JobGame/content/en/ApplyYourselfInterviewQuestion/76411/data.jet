@@ -9,11 +9,11 @@
    "t": "A",
    "v": "question",
    "n": "QuestionAudio",
-   "s": "Quelle est votre tenue de puissance idéale ?"
+   "s": "Dans quelle tenue vous sentez-vous le plus sûr de vous ?"
   },
   {
    "t": "S",
-   "v": "Quelle est votre tenue de puissance idéale ?",
+   "v": "Dans quelle tenue vous sentez-vous le plus sûr de vous ?",
    "n": "QuestionText"
   },
   {

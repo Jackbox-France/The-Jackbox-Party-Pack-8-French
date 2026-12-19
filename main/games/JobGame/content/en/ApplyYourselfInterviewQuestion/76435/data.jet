@@ -9,11 +9,11 @@
    "t": "A",
    "v": "question",
    "n": "QuestionAudio",
-   "s": "Où aimeriez-vous aller pour la retraite d'entreprise ?"
+   "s": "Où aimeriez-vous organiser le prochain séminaire d'entreprise ?"
   },
   {
    "t": "S",
-   "v": "Où aimeriez-vous aller pour la retraite d'entreprise ?",
+   "v": "Où aimeriez-vous organiser le prochain séminaire d'entreprise ?",
    "n": "QuestionText"
   },
   {

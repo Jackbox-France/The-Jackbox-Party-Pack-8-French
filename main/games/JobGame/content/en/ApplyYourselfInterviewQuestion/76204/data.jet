@@ -9,11 +9,11 @@
    "t": "A",
    "v": "question",
    "n": "QuestionAudio",
-   "s": "Quel est le travail de vos rêves?"
+   "s": "Quel est le métier de vos rêves ?"
   },
   {
    "t": "S",
-   "v": "Quel est le travail de vos rêves?",
+   "v": "Quel est le métier de vos rêves ?",
    "n": "QuestionText"
   },
   {

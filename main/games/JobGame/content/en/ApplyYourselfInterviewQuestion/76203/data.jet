@@ -9,11 +9,11 @@
    "t": "A",
    "v": "question",
    "n": "QuestionAudio",
-   "s": "Comment aimeriez-vous être géré ?"
+   "s": "Comment aimeriez-vous que votre responsable vous accompagne ?"
   },
   {
    "t": "S",
-   "v": "Comment aimeriez-vous être géré ?",
+   "v": "Comment aimeriez-vous que votre responsable vous accompagne ?",
    "n": "QuestionText"
   },
   {

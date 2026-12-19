@@ -9,11 +9,11 @@
    "t": "A",
    "v": "question",
    "n": "QuestionAudio",
-   "s": "Que faisiez-vous pendant l'interruption de votre carrière professionnelle ?"
+   "s": "Qu'avez-vous fait pendant cette période sans emploi ?"
   },
   {
    "t": "S",
-   "v": "Que faisiez-vous pendant l'interruption de votre carrière professionnelle ?",
+   "v": "Qu'avez-vous fait pendant cette période sans emploi ?",
    "n": "QuestionText"
   },
   {

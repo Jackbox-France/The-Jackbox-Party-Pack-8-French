@@ -9,11 +9,11 @@
    "t": "A",
    "v": "question",
    "n": "QuestionAudio",
-   "s": "Où devons-nous envoyer votre premier chèque de paie ?"
+   "s": "Sur quel compte doit-on verser votre premier salaire ?"
   },
   {
    "t": "S",
-   "v": "Où devons-nous envoyer votre premier chèque de paie ?",
+   "v": "Sur quel compte doit-on verser votre premier salaire ?",
    "n": "QuestionText"
   },
   {

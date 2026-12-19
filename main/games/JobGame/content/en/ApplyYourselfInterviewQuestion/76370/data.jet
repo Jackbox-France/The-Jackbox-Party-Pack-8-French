@@ -9,11 +9,11 @@
    "t": "A",
    "v": "question",
    "n": "QuestionAudio",
-   "s": "Qu'espérez-vous trouver dans la salle de récréation du bureau?"
+   "s": "Qu'aimeriez-vous trouver dans l'espace détente du bureau ?"
   },
   {
    "t": "S",
-   "v": "Qu'espérez-vous trouver dans la salle de récréation du bureau?",
+   "v": "Qu'aimeriez-vous trouver dans l'espace détente du bureau ?",
    "n": "QuestionText"
   },
   {

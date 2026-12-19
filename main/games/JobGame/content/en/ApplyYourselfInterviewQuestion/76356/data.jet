@@ -9,11 +9,11 @@
    "t": "A",
    "v": "question",
    "n": "QuestionAudio",
-   "s": "Que dirait le service RH de votre dernier emploi à votre sujet ?"
+   "s": "Que dirait le service des ressources humaines de votre ancien employeur à votre sujet ?"
   },
   {
    "t": "S",
-   "v": "Que dirait le service RH de votre dernier emploi à votre sujet ?",
+   "v": "Que dirait le service des ressources humaines de votre ancien employeur à votre sujet ?",
    "n": "QuestionText"
   },
   {

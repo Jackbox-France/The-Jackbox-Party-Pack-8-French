@@ -9,11 +9,11 @@
    "t": "A",
    "v": "question",
    "n": "QuestionAudio",
-   "s": "Que pensez-vous des romances entre bureaux ?"
+   "s": "Que pensez-vous des relations amoureuses entre collègues ?"
   },
   {
    "t": "S",
-   "v": "Que pensez-vous des romances entre bureaux ?",
+   "v": "Que pensez-vous des relations amoureuses entre collègues ?",
    "n": "QuestionText"
   },
   {

@@ -9,11 +9,11 @@
    "t": "A",
    "v": "question",
    "n": "QuestionAudio",
-   "s": "Quel exercice de consolidation d'équipe aimeriez-vous que nous mettions en oeuvre ?"
+   "s": "Quelle activité de cohésion d'équipe aimeriez-vous mettre en place ?"
   },
   {
    "t": "S",
-   "v": "Quel exercice de consolidation d'équipe aimeriez-vous que nous mettions en oeuvre ?",
+   "v": "Quelle activité de cohésion d'équipe aimeriez-vous mettre en place ?",
    "n": "QuestionText"
   },
   {

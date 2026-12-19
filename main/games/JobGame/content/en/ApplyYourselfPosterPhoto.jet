@@ -43,7 +43,7 @@
    "x": false
   },
   {
-   "altText": "personnes faisant un tape m'en cinq sur une montagne",
+   "altText": "personnes se tapant dans la main sur une montagne",
    "id": "86139",
    "isValid": "",
    "x": false
@@ -109,7 +109,7 @@
    "x": false
   },
   {
-   "altText": "personne se tenant a l'entrée d'une grotte",
+   "altText": "personne se tenant à l'entrée d'une grotte",
    "id": "86150",
    "isValid": "",
    "x": false
@@ -265,7 +265,7 @@
    "x": false
   },
   {
-   "altText": "arc en ciel",
+   "altText": "arc-en-ciel",
    "id": "86230",
    "isValid": "",
    "x": false
@@ -313,7 +313,7 @@
    "x": false
   },
   {
-   "altText": "personne regardant a travers la fenêtre",
+   "altText": "personne regardant à travers la fenêtre",
    "id": "86238",
    "isValid": "",
    "x": false
@@ -355,7 +355,7 @@
    "x": false
   },
   {
-   "altText": "la terre vu de l'espace",
+   "altText": "la Terre vue de l'espace",
    "id": "86245",
    "isValid": "",
    "x": false
@@ -433,7 +433,7 @@
    "x": false
   },
   {
-   "altText": "route avec des grands fissures dessus",
+   "altText": "route avec de grandes fissures",
    "id": "86258",
    "isValid": "",
    "x": false
@@ -475,7 +475,7 @@
    "x": false
   },
   {
-   "altText": "pain dans un grille pain",
+   "altText": "pain dans un grille-pain",
    "id": "86265",
    "isValid": "",
    "x": false
@@ -529,7 +529,7 @@
    "x": false
   },
   {
-   "altText": "passerelle au dessus de l'eau",
+   "altText": "passerelle au-dessus de l'eau",
    "id": "86274",
    "isValid": "",
    "x": false
@@ -619,7 +619,7 @@
    "x": false
   },
   {
-   "altText": "boite d'oeufs ouverte sur un fond rose",
+   "altText": "boîte d'œufs ouverte sur un fond rose",
    "id": "86795",
    "isValid": "",
    "x": false
@@ -631,7 +631,7 @@
    "x": false
   },
   {
-   "altText": "mains se touchant a travers un cercle brillant",
+   "altText": "mains se touchant à travers un cercle brillant",
    "id": "86797",
    "isValid": "",
    "x": false

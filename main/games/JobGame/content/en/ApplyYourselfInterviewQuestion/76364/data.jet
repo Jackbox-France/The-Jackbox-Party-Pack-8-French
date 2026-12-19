@@ -9,11 +9,11 @@
    "t": "A",
    "v": "question",
    "n": "QuestionAudio",
-   "s": "Comment décririez-vous votre look ?"
+   "s": "C'est vendredi, la tenue décontractée est autorisée au bureau. Vous venez habillé comment ?"
   },
   {
    "t": "S",
-   "v": "Comment décririez-vous votre look ?",
+   "v": "C'est vendredi, la tenue décontractée est autorisée au bureau. Vous venez habillé comment ?",
    "n": "QuestionText"
   },
   {

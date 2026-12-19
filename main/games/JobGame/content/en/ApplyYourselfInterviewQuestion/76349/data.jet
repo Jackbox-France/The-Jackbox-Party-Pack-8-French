@@ -9,11 +9,11 @@
    "t": "A",
    "v": "question",
    "n": "QuestionAudio",
-   "s": "Quel est votre plan de sauvegarde professionnel ?"
+   "s": "Quel est votre plan B pour votre carrière ?"
   },
   {
    "t": "S",
-   "v": "Quel est votre plan de sauvegarde professionnel ?",
+   "v": "Quel est votre plan B pour votre carrière ?",
    "n": "QuestionText"
   },
   {
