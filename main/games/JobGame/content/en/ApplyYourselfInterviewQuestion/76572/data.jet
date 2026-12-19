@@ -1,0 +1,36 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasQuestionAudio"
+  },
+  {
+   "t": "A",
+   "v": "question",
+   "n": "QuestionAudio",
+   "s": "A participé au concours de bureaux organisés : \"{{BLANK}} Concours\"\n\nS'est inscrit au club \"{{BLANK}} vendredis\""
+  },
+  {
+   "t": "S",
+   "v": "A participé au concours de bureaux organisés : \"{{BLANK}} Concours\"\n\nS'est inscrit au club \"{{BLANK}} vendredis\"",
+   "n": "QuestionText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasRound3HeaderAudio"
+  },
+  {
+   "t": "A",
+   "v": "round3Header",
+   "n": "Round3HeaderAudio",
+   "s": "Cohésion d'équipe"
+  },
+  {
+   "t": "S",
+   "v": "Cohésion d'équipe",
+   "n": "Round3HeaderText"
+  }
+ ]
+}

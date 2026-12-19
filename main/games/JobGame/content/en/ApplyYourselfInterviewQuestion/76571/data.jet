@@ -1,0 +1,36 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasQuestionAudio"
+  },
+  {
+   "t": "A",
+   "v": "question",
+   "n": "QuestionAudio",
+   "s": "{{BLANK}} augmenté de 15 %\n\nRéduit significativement {{BLANK}}"
+  },
+  {
+   "t": "S",
+   "v": "{{BLANK}} augmenté de 15 %\n\nRéduit significativement {{BLANK}}",
+   "n": "QuestionText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasRound3HeaderAudio"
+  },
+  {
+   "t": "A",
+   "v": "round3Header",
+   "n": "Round3HeaderAudio",
+   "s": "Résultats"
+  },
+  {
+   "t": "S",
+   "v": "Résultats",
+   "n": "Round3HeaderText"
+  }
+ ]
+}

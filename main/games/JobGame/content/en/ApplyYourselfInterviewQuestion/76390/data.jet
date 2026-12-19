@@ -1,0 +1,36 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasQuestionAudio"
+  },
+  {
+   "t": "A",
+   "v": "question",
+   "n": "QuestionAudio",
+   "s": "{{BLANK}} du mois\n\n{{BLANK}} de l'année"
+  },
+  {
+   "t": "S",
+   "v": "{{BLANK}} du mois\n\n{{BLANK}} de l'année",
+   "n": "QuestionText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasRound3HeaderAudio"
+  },
+  {
+   "t": "A",
+   "v": "round3Header",
+   "n": "Round3HeaderAudio",
+   "s": "Prix et distinctions"
+  },
+  {
+   "t": "S",
+   "v": "Prix et distinctions",
+   "n": "Round3HeaderText"
+  }
+ ]
+}

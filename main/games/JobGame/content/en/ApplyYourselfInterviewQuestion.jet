@@ -27,7 +27,7 @@
   {
     "id": "76203",
     "isValid": "",
-    "question": "Comment aimeriez-vous être géré ?",
+    "question": "Comment aimeriez-vous que votre responsable vous accompagne ?",
     "round": "one",
     "round3Header": null,
     "x": false
@@ -35,7 +35,7 @@
   {
     "id": "76204",
     "isValid": "",
-    "question": "Quel est le travail de vos rêves?",
+    "question": "Quel est le métier de vos rêves ?",
     "round": "one",
     "round3Header": null,
     "x": false
@@ -75,7 +75,7 @@
   {
     "id": "76211",
     "isValid": "",
-    "question": "Que faisiez-vous pendant l'interruption de votre carrière professionnelle ?",
+    "question": "Qu'avez-vous fait pendant cette période sans emploi ?",
     "round": "one",
     "round3Header": null,
     "x": false
@@ -147,7 +147,7 @@
   {
     "id": "76221",
     "isValid": "",
-    "question": "Quel est le retour le plus important que vous ayez jamais reçu ?",
+    "question": "Quel est le commentaire le plus marquant qu'on vous ait fait sur votre travail ?",
     "round": "one",
     "round3Header": null,
     "x": false
@@ -187,7 +187,7 @@
   {
     "id": "76306",
     "isValid": "",
-    "question": "Comment se calmer quand on est stressé ?",
+    "question": "Comment faites-vous pour garder votre calme quand vous êtes stressé ?",
     "round": "one",
     "round3Header": null,
     "x": false
@@ -267,7 +267,7 @@
   {
     "id": "76316",
     "isValid": "",
-    "question": "Comment gèrez-vous le conflit ?",
+    "question": "Comment gérez-vous le conflit ?",
     "round": "one",
     "round3Header": null,
     "x": false
@@ -331,7 +331,7 @@
   {
     "id": "76349",
     "isValid": "",
-    "question": "Quel est votre plan de sauvegarde professionnel ?",
+    "question": "Quel est votre plan B pour votre carrière ?",
     "round": "one",
     "round3Header": null,
     "x": false
@@ -347,7 +347,7 @@
   {
     "id": "76351",
     "isValid": "",
-    "question": "Pourquoi avez-vous quitté votre ancien métier ?",
+    "question": "Pourquoi avez-vous quitté votre ancien emploi ?",
     "round": "one",
     "round3Header": null,
     "x": false
@@ -387,7 +387,7 @@
   {
     "id": "76356",
     "isValid": "",
-    "question": "Que dirait le service RH de votre dernier emploi à votre sujet ?",
+    "question": "Que dirait le service des ressources humaines de votre ancien employeur à votre sujet ?",
     "round": "one",
     "round3Header": null,
     "x": false
@@ -427,7 +427,7 @@
   {
     "id": "76362",
     "isValid": "",
-    "question": "Que pensez-vous des romances entre bureaux ?",
+    "question": "Que pensez-vous des relations amoureuses entre collègues ?",
     "round": "one",
     "round3Header": null,
     "x": false
@@ -443,7 +443,7 @@
   {
     "id": "76364",
     "isValid": "",
-    "question": "Comment décririez-vous votre look ?",
+    "question": "C'est vendredi, la tenue décontractée est autorisée au bureau. Vous venez habillé comment ?",
     "round": "one",
     "round3Header": null,
     "x": false
@@ -459,7 +459,7 @@
   {
     "id": "76368",
     "isValid": "",
-    "question": "Où devons-nous envoyer votre premier chèque de paie ?",
+    "question": "Sur quel compte doit-on verser votre premier salaire ?",
     "round": "one",
     "round3Header": null,
     "x": false
@@ -467,7 +467,7 @@
   {
     "id": "76369",
     "isValid": "",
-    "question": "Quel exercice de consolidation d'équipe aimeriez-vous que nous mettions en oeuvre ?",
+    "question": "Quelle activité de cohésion d'équipe aimeriez-vous mettre en place ?",
     "round": "one",
     "round3Header": null,
     "x": false
@@ -475,7 +475,7 @@
   {
     "id": "76370",
     "isValid": "",
-    "question": "Qu'espérez-vous trouver dans la salle de récréation du bureau?",
+    "question": "Qu'aimeriez-vous trouver dans l'espace détente du bureau ?",
     "round": "one",
     "round3Header": null,
     "x": false
@@ -523,7 +523,7 @@
   {
     "id": "76411",
     "isValid": "",
-    "question": "Quelle est votre tenue de puissance idéale ?",
+    "question": "Dans quelle tenue vous sentez-vous le plus sûr de vous ?",
     "round": "one",
     "round3Header": null,
     "x": false
@@ -579,7 +579,7 @@
   {
     "id": "76435",
     "isValid": "",
-    "question": "Où aimeriez-vous aller pour la retraite d'entreprise ?",
+    "question": "Où aimeriez-vous organiser le prochain séminaire d'entreprise ?",
     "round": "one",
     "round3Header": null,
     "x": false
@@ -587,7 +587,7 @@
   {
     "id": "76436",
     "isValid": "",
-    "question": "Comment géreriez-vous les employés sans leur parler ?",
+    "question": "Comment dirigeriez-vous vos employés sans les prendre de haut ?",
     "round": "one",
     "round3Header": null,
     "x": false
@@ -1203,7 +1203,7 @@
   {
     "id": "76419",
     "isValid": "",
-    "question": "C'est le jour \"opposé\" (tout le monde inverse ses roles), et maintenant VOUS ÊTES le patron. Quel est votre premier décret ?",
+    "question": "C'est le jour \"opposé\" (tout le monde inverse ses rôles), et maintenant VOUS ÊTES le patron. Quel est votre premier décret ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -1635,7 +1635,7 @@
   {
     "id": "77205",
     "isValid": "",
-    "question": "Vous avez accidentellement petté dans un espace de bureau ouvert. Quelle est la meilleure chose à dire après le pet ?",
+    "question": "Vous avez accidentellement pété dans un espace de bureau ouvert. Quelle est la meilleure chose à dire après le pet ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2555,7 +2555,7 @@
   {
     "id": "78080",
     "isValid": "",
-    "question": "Vous décidez de jouer à la marrelle dans l'entrprise. Que dites-vous au PDG ?",
+    "question": "Vous décidez de jouer à la marelle dans l'entreprise. Que dites-vous au PDG ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -2835,7 +2835,7 @@
   {
     "id": "78648",
     "isValid": "",
-    "question": "Le bureau est actuellement en train de bruler, mais vous avez besoin d'un dossier important. Que faites-vous ?",
+    "question": "Le bureau est actuellement en train de brûler, mais vous avez besoin d'un dossier important. Que faites-vous ?",
     "round": "two",
     "round3Header": null,
     "x": false
@@ -3413,7 +3413,7 @@
     "isValid": "",
     "question": "Université de {{BLANK}}\n\nMajeure en {{BLANK}}",
     "round": "three",
-    "round3Header": "Education",
+    "round3Header": "Formation",
     "x": false
   },
   {
@@ -3421,7 +3421,7 @@
     "isValid": "",
     "question": "{{BLANK}}\n@\n{{BLANK}}.com",
     "round": "three",
-    "round3Header": "Contact Info",
+    "round3Header": "Coordonnées",
     "x": false
   },
   {
@@ -3429,7 +3429,7 @@
     "isValid": "",
     "question": "A travaillé chez {{BLANK}} Inc.\n\nAgent en chef de/du {{BLANK}}",
     "round": "three",
-    "round3Header": "Former Employer",
+    "round3Header": "Ancien employeur",
     "x": false
   },
   {
@@ -3437,7 +3437,7 @@
     "isValid": "",
     "question": "Maîtrise de {{BLANK}} et {{BLANK}}",
     "round": "three",
-    "round3Header": "Relevant Skills",
+    "round3Header": "Compétences clés",
     "x": false
   },
   {
@@ -3445,7 +3445,7 @@
     "isValid": "",
     "question": "À temps partiel {{BLANK}}\n\nÀ temps plein {{BLANK}}",
     "round": "three",
-    "round3Header": "Work Experience",
+    "round3Header": "Expérience professionnelle",
     "x": false
   },
   {
@@ -3453,7 +3453,7 @@
     "isValid": "",
     "question": "{{BLANK}} du mois\n\n{{BLANK}} de l'année",
     "round": "three",
-    "round3Header": "Awards and Achievements",
+    "round3Header": "Prix et distinctions",
     "x": false
   },
   {
@@ -3461,7 +3461,7 @@
     "isValid": "",
     "question": "Membre de la Société {{BLANK}}\n\nProfessionnel {{BLANK}}",
     "round": "three",
-    "round3Header": "Personal Accomplishments",
+    "round3Header": "Réussites personnelles",
     "x": false
   },
   {
@@ -3469,13 +3469,13 @@
     "isValid": "",
     "question": "Invité {{BLANK}} à la conférence {{BLANK}}",
     "round": "three",
-    "round3Header": "Conference Appearances",
+    "round3Header": "Conférences",
     "x": false
   },
   {
     "id": "76396",
     "isValid": "",
-    "question": "A joué le rôle {{BLANK}}\n\ndans le film : Les seigneur des {{BLANK}}\"",
+    "question": "A joué le rôle {{BLANK}}\n\ndans le film : Les Seigneurs des {{BLANK}}\"",
     "round": "three",
     "round3Header": "Sports",
     "x": false
@@ -3485,7 +3485,7 @@
     "isValid": "",
     "question": "Concours remporté {{BLANK}}\n\nPseudo : \"Le {{BLANK}}\"",
     "round": "three",
-    "round3Header": "Fun Facts",
+    "round3Header": "Le saviez-vous ?",
     "x": false
   },
   {
@@ -3493,7 +3493,7 @@
     "isValid": "",
     "question": "Parle couramment le {{BLANK}}\n\nA étudié à l'Académie de {{BLANK}}",
     "round": "three",
-    "round3Header": "Special Skills",
+    "round3Header": "Compétences particulières",
     "x": false
   },
   {
@@ -3501,7 +3501,7 @@
     "isValid": "",
     "question": "Diplôme honorifique en {{BLANK}}\n\nRésidence à l'Institut {{BLANK}}",
     "round": "three",
-    "round3Header": "Special Honors",
+    "round3Header": "Distinctions spéciales",
     "x": false
   },
   {
@@ -3517,7 +3517,7 @@
     "isValid": "",
     "question": "A fondé la fondation {{BLANK}} pour {{BLANK}}",
     "round": "three",
-    "round3Header": "Charity",
+    "round3Header": "Bénévolat caritatif",
     "x": false
   },
   {
@@ -3525,7 +3525,7 @@
     "isValid": "",
     "question": "Stagiaire aux cabinets d'avocats de {{BLANK}} & {{BLANK}}",
     "round": "three",
-    "round3Header": "Legal Experience",
+    "round3Header": "Expérience juridique",
     "x": false
   },
   {
@@ -3533,7 +3533,7 @@
     "isValid": "",
     "question": "Vérifié sur {{BLANK}}.com\n\nDevenu viral après {{BLANK}}",
     "round": "three",
-    "round3Header": "Social Media",
+    "round3Header": "Réseaux sociaux",
     "x": false
   },
   {
@@ -3541,7 +3541,7 @@
     "isValid": "",
     "question": "Appelez s'il vous plaît:\nProfesseur {{BLANK}}\n\nS'il vous plaît NE PAS appeler:\n{{BLANK}} Johnson",
     "round": "three",
-    "round3Header": "References",
+    "round3Header": "Références",
     "x": false
   },
   {
@@ -3549,7 +3549,7 @@
     "isValid": "",
     "question": "A étudié à {{BLANK}}\n\nA inventé \"Poulet & {{BLANK}}\"",
     "round": "three",
-    "round3Header": "Culinary Experience",
+    "round3Header": "Expérience culinaire",
     "x": false
   },
   {
@@ -3557,7 +3557,7 @@
     "isValid": "",
     "question": "Elu maire de {{BLANK}}\n\nRappelé en raison de {{BLANK}}",
     "round": "three",
-    "round3Header": "Civic Service",
+    "round3Header": "Engagement citoyen",
     "x": false
   },
   {
@@ -3565,7 +3565,7 @@
     "isValid": "",
     "question": "A reçu la médaille d'excellence de {{BLANK}} en {{BLANK}}",
     "round": "three",
-    "round3Header": "Meritorious Conduct",
+    "round3Header": "Conduite exemplaire",
     "x": false
   },
   {
@@ -3573,13 +3573,13 @@
     "isValid": "",
     "question": "123 {{BLANK}} Rue\n\n{{BLANK}} Ville, États-Unis",
     "round": "three",
-    "round3Header": "Mailing Address",
+    "round3Header": "Adresse postale",
     "x": false
   },
   {
     "id": "76566",
     "isValid": "",
-    "question": "Manager sur le projet {{BLANK}}\n\nManager dans l'entrprise {{BLANK}}",
+    "question": "Manager sur le projet {{BLANK}}\n\nManager dans l'entreprise {{BLANK}}",
     "round": "three",
     "round3Header": "Leadership",
     "x": false
@@ -3589,15 +3589,15 @@
     "isValid": "",
     "question": "{{BLANK}}-orienté\n\nAmoureux de {{BLANK}}",
     "round": "three",
-    "round3Header": "Personal Background",
+    "round3Header": "Profil personnel",
     "x": false
   },
   {
     "id": "76568",
     "isValid": "",
-    "question": "{{BLANK}} Analyste\n\nA écrit un livre sûr {{BLANK}}",
+    "question": "{{BLANK}} Analyste\n\nA écrit un livre sur {{BLANK}}",
     "round": "three",
-    "round3Header": "Research",
+    "round3Header": "Recherche",
     "x": false
   },
   {
@@ -3605,7 +3605,7 @@
     "isValid": "",
     "question": "Bénévole à \n\"Gros {{BLANK}}, Petit {{BLANK}}\"",
     "round": "three",
-    "round3Header": "Volunteer Work",
+    "round3Header": "Bénévolat",
     "x": false
   },
   {
@@ -3613,7 +3613,7 @@
     "isValid": "",
     "question": "J'ai appris à {{BLANK}} à l'aide de {{BLANK}}",
     "round": "three",
-    "round3Header": "Teaching Experience",
+    "round3Header": "Expérience d'enseignement",
     "x": false
   },
   {
@@ -3621,7 +3621,7 @@
     "isValid": "",
     "question": "{{BLANK}} augmenté de 15 %\n\nRéduit significativement {{BLANK}}",
     "round": "three",
-    "round3Header": "Performance",
+    "round3Header": "Résultats",
     "x": false
   },
   {
@@ -3629,15 +3629,15 @@
     "isValid": "",
     "question": "A participé au concours de bureaux organisés : \"{{BLANK}} Concours\"\n\nS'est inscrit au club \"{{BLANK}} vendredis\"",
     "round": "three",
-    "round3Header": "Morale Building",
+    "round3Header": "Cohésion d'équipe",
     "x": false
   },
   {
     "id": "76578",
     "isValid": "",
-    "question": "Discours d'entrprise prononcé :\n\"Comment {{BLANK}} un {{BLANK}}\"",
+    "question": "Discours d'entreprise prononcé :\n\"Comment {{BLANK}} un {{BLANK}}\"",
     "round": "three",
-    "round3Header": "Conferences",
+    "round3Header": "Conférences",
     "x": false
   },
   {
@@ -3645,7 +3645,7 @@
     "isValid": "",
     "question": "Préfère être en payé en {{BLANK}}\n\nDoit travailler à côté de {{BLANK}}",
     "round": "three",
-    "round3Header": "Additional Demands",
+    "round3Header": "Exigences supplémentaires",
     "x": false
   },
   {
@@ -3653,7 +3653,7 @@
     "isValid": "",
     "question": "Invité fréquent sur le podcast \"{{BLANK}} et {{BLANK}}\"",
     "round": "three",
-    "round3Header": "Media Training",
+    "round3Header": "Formation aux médias",
     "x": false
   },
   {
@@ -3661,7 +3661,7 @@
     "isValid": "",
     "question": "Nommé \"Meilleur {{BLANK}}\" par {{BLANK}} Magazine",
     "round": "three",
-    "round3Header": "Accolades",
+    "round3Header": "Récompenses",
     "x": false
   },
   {
@@ -3669,7 +3669,7 @@
     "isValid": "",
     "question": "{{BLANK}} Certifié par l'American {{BLANK}} Society",
     "round": "three",
-    "round3Header": "Special Skills",
+    "round3Header": "Compétences particulières",
     "x": false
   },
   {
@@ -3677,7 +3677,7 @@
     "isValid": "",
     "question": "Médaille de {{BLANK}} pour l'héroïque {{BLANK}}",
     "round": "three",
-    "round3Header": "Honors",
+    "round3Header": "Distinctions",
     "x": false
   },
   {
@@ -3685,7 +3685,7 @@
     "isValid": "",
     "question": "Parle couramment {{BLANK}}\n\nEt conversationnellement {{BLANK}}",
     "round": "three",
-    "round3Header": "Special Skills",
+    "round3Header": "Compétences particulières",
     "x": false
   },
   {
@@ -3693,7 +3693,7 @@
     "isValid": "",
     "question": "{{BLANK}} le matin\n\n{{BLANK}} la nuit",
     "round": "three",
-    "round3Header": "Personal Motto",
+    "round3Header": "Devise personnelle",
     "x": false
   },
   {
@@ -3701,7 +3701,7 @@
     "isValid": "",
     "question": "Serveur au restaurant \"{{BLANK}} & {{BLANK}}\"",
     "round": "three",
-    "round3Header": "Work Experience",
+    "round3Header": "Expérience professionnelle",
     "x": false
   },
   {
@@ -3709,7 +3709,7 @@
     "isValid": "",
     "question": "A joué le rôle de \"{{BLANK}}\" dans [i]{{BLANK}} la comédie musicale ![/i]",
     "round": "three",
-    "round3Header": "Performing Arts",
+    "round3Header": "Arts du spectacle",
     "x": false
   },
   {
@@ -3717,7 +3717,7 @@
     "isValid": "",
     "question": "{{BLANK}} dans les rues\n\n{{BLANK}} dans les feuilles",
     "round": "three",
-    "round3Header": "Personal Character",
+    "round3Header": "Personnalité",
     "x": true
   },
   {
@@ -3725,7 +3725,7 @@
     "isValid": "",
     "question": "A vendu le plus {{BLANK}} pour les {{BLANK}} Scouts",
     "round": "three",
-    "round3Header": "Volunteer Work",
+    "round3Header": "Bénévolat",
     "x": false
   },
   {
@@ -3733,7 +3733,7 @@
     "isValid": "",
     "question": "Promu en tant que {{BLANK}}\n\naprès 3 ans de {{BLANK}}",
     "round": "three",
-    "round3Header": "Job History",
+    "round3Header": "Parcours professionnel",
     "x": false
   },
   {
@@ -3741,7 +3741,7 @@
     "isValid": "",
     "question": "Pilote {{BLANK}} licencié\n\nCollectionneur de {{BLANK}} rares",
     "round": "three",
-    "round3Header": "Hobbies",
+    "round3Header": "Loisirs",
     "x": false
   },
   {
@@ -3749,7 +3749,7 @@
     "isValid": "",
     "question": "Assistant du professeur {{BLANK}}\n\nA l'école des Beaux {{BLANK}}",
     "round": "three",
-    "round3Header": "Assistant Teacher",
+    "round3Header": "Assistant pédagogique",
     "x": false
   },
   {
@@ -3757,7 +3757,7 @@
     "isValid": "",
     "question": "A dirigé {{BLANK}} à l'école {{BLANK}}",
     "round": "three",
-    "round3Header": "School Leadership",
+    "round3Header": "Responsabilités scolaires",
     "x": false
   },
   {
@@ -3765,7 +3765,7 @@
     "isValid": "",
     "question": "{{BLANK}} mention très bien\nElu meilleur {{BLANK}}",
     "round": "three",
-    "round3Header": "School Honors",
+    "round3Header": "Distinctions scolaires",
     "x": false
   },
   {
@@ -3773,13 +3773,13 @@
     "isValid": "",
     "question": "{{BLANK}} sauvage entraîné à {{BLANK}}",
     "round": "three",
-    "round3Header": "Wildlife Experience",
+    "round3Header": "Expérience animalière",
     "x": false
   },
   {
     "id": "78674",
     "isValid": "",
-    "question": "A inventé {{BLANK}}\nA arretté {{BLANK}}",
+    "question": "A inventé {{BLANK}}\nA arrêté {{BLANK}}",
     "round": "three",
     "round3Header": "Innovation",
     "x": false
@@ -3789,7 +3789,7 @@
     "isValid": "",
     "question": "A peint {{BLANK}}\nAvec une compétence accrue pour {{BLANK}}",
     "round": "three",
-    "round3Header": "Artistry",
+    "round3Header": "Talents artistiques",
     "x": false
   },
   {
@@ -3797,7 +3797,7 @@
     "isValid": "",
     "question": "Diplômé {{BLANK}} sans mention\n\nMaster en {{BLANK}}-ologie",
     "round": "three",
-    "round3Header": "Academic Excellence",
+    "round3Header": "Excellence académique",
     "x": false
   },
   {
@@ -3805,15 +3805,15 @@
     "isValid": "",
     "question": "A inventé l'expression \"Eh bien, {{BLANK}} est {{BLANK}} !\"",
     "round": "three",
-    "round3Header": "Fun Facts",
+    "round3Header": "Le saviez-vous ?",
     "x": false
   },
   {
     "id": "78949",
     "isValid": "",
-    "question": "A coaché ​​un groupe hétéroclite de {{BLANK}}\n\nA remporté le championnat {{BLANK}}",
+    "question": "A coaché un groupe hétéroclite de {{BLANK}}\n\nA remporté le championnat {{BLANK}}",
     "round": "three",
-    "round3Header": "Mentorship",
+    "round3Header": "Mentorat",
     "x": false
   }
 ]

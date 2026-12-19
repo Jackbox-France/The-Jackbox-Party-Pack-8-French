@@ -1,0 +1,35 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasQuestionAudio"
+  },
+  {
+   "t": "A",
+   "v": "question",
+   "n": "QuestionAudio",
+   "s": "Baptiste, le clown du bureau, vous a piégé pour que vous vous asseyiez sur un coussin péteur. Tout le monde vous regarde. Comment répondez-vous ?"
+  },
+  {
+   "t": "S",
+   "v": "Baptiste, le clown du bureau, vous a piégé pour que vous vous asseyiez sur un coussin péteur. Tout le monde vous regarde. Comment répondez-vous ?",
+   "n": "QuestionText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasRound3HeaderAudio"
+  },
+  {
+   "t": "A",
+   "v": "round3Header",
+   "n": "Round3HeaderAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Round3HeaderText"
+  }
+ ]
+}

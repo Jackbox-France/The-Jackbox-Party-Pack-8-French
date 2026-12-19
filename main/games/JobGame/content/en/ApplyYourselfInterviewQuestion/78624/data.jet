@@ -1,0 +1,36 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasQuestionAudio"
+  },
+  {
+   "t": "A",
+   "v": "question",
+   "n": "QuestionAudio",
+   "s": "Promu en tant que {{BLANK}}\n\naprès 3 ans de {{BLANK}}"
+  },
+  {
+   "t": "S",
+   "v": "Promu en tant que {{BLANK}}\n\naprès 3 ans de {{BLANK}}",
+   "n": "QuestionText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasRound3HeaderAudio"
+  },
+  {
+   "t": "A",
+   "v": "round3Header",
+   "n": "Round3HeaderAudio",
+   "s": "Parcours professionnel"
+  },
+  {
+   "t": "S",
+   "v": "Parcours professionnel",
+   "n": "Round3HeaderText"
+  }
+ ]
+}

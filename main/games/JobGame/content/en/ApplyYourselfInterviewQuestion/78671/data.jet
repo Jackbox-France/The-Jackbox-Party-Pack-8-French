@@ -1,0 +1,36 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasQuestionAudio"
+  },
+  {
+   "t": "A",
+   "v": "question",
+   "n": "QuestionAudio",
+   "s": "A dirigé {{BLANK}} à l'école {{BLANK}}"
+  },
+  {
+   "t": "S",
+   "v": "A dirigé {{BLANK}} à l'école {{BLANK}}",
+   "n": "QuestionText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasRound3HeaderAudio"
+  },
+  {
+   "t": "A",
+   "v": "round3Header",
+   "n": "Round3HeaderAudio",
+   "s": "Responsabilités scolaires"
+  },
+  {
+   "t": "S",
+   "v": "Responsabilités scolaires",
+   "n": "Round3HeaderText"
+  }
+ ]
+}

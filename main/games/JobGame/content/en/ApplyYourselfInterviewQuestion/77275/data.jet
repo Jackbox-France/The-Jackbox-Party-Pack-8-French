@@ -1,0 +1,35 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasQuestionAudio"
+  },
+  {
+   "t": "A",
+   "v": "question",
+   "n": "QuestionAudio",
+   "s": "Si notre bureau était filmé pour une Sitcom, à quelles dérives farfelues pourrions-nous nous attendre de votre personnage ?"
+  },
+  {
+   "t": "S",
+   "v": "Si notre bureau était filmé pour une Sitcom, à quelles dérives farfelues pourrions-nous nous attendre de votre personnage ?",
+   "n": "QuestionText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasRound3HeaderAudio"
+  },
+  {
+   "t": "A",
+   "v": "round3Header",
+   "n": "Round3HeaderAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Round3HeaderText"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasQuestionAudio"
+  },
+  {
+   "t": "A",
+   "v": "question",
+   "n": "QuestionAudio",
+   "s": "Lors de la fête d'entreprise, tout le monde a partagé un secret vulnérable, et c'est votre tour. Que dites-vous ?"
+  },
+  {
+   "t": "S",
+   "v": "Lors de la fête d'entreprise, tout le monde a partagé un secret vulnérable, et c'est votre tour. Que dites-vous ?",
+   "n": "QuestionText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasRound3HeaderAudio"
+  },
+  {
+   "t": "A",
+   "v": "round3Header",
+   "n": "Round3HeaderAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Round3HeaderText"
+  }
+ ]
+}

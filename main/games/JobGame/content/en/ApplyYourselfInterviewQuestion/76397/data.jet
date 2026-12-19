@@ -1,0 +1,36 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasQuestionAudio"
+  },
+  {
+   "t": "A",
+   "v": "question",
+   "n": "QuestionAudio",
+   "s": "Concours remporté {{BLANK}}\n\nPseudo : \"Le {{BLANK}}\""
+  },
+  {
+   "t": "S",
+   "v": "Concours remporté {{BLANK}}\n\nPseudo : \"Le {{BLANK}}\"",
+   "n": "QuestionText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasRound3HeaderAudio"
+  },
+  {
+   "t": "A",
+   "v": "round3Header",
+   "n": "Round3HeaderAudio",
+   "s": "Le saviez-vous ?"
+  },
+  {
+   "t": "S",
+   "v": "Le saviez-vous ?",
+   "n": "Round3HeaderText"
+  }
+ ]
+}

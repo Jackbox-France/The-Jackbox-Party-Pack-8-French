@@ -1,0 +1,36 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasQuestionAudio"
+  },
+  {
+   "t": "A",
+   "v": "question",
+   "n": "QuestionAudio",
+   "s": "Manager sur le projet {{BLANK}}\n\nManager dans l'entreprise {{BLANK}}"
+  },
+  {
+   "t": "S",
+   "v": "Manager sur le projet {{BLANK}}\n\nManager dans l'entreprise {{BLANK}}",
+   "n": "QuestionText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasRound3HeaderAudio"
+  },
+  {
+   "t": "A",
+   "v": "round3Header",
+   "n": "Round3HeaderAudio",
+   "s": "Leadership"
+  },
+  {
+   "t": "S",
+   "v": "Leadership",
+   "n": "Round3HeaderText"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasQuestionAudio"
+  },
+  {
+   "t": "A",
+   "v": "question",
+   "n": "QuestionAudio",
+   "s": "On s'est fait avoir par un vendeur qui parle vite... encore une fois. Que devrions-nous faire de toutes les bananes et la super colle que nous avons achetées ?"
+  },
+  {
+   "t": "S",
+   "v": "On s'est fait avoir par un vendeur qui parle vite... encore une fois. Que devrions-nous faire de toutes les bananes et la super colle que nous avons achetées ?",
+   "n": "QuestionText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasRound3HeaderAudio"
+  },
+  {
+   "t": "A",
+   "v": "round3Header",
+   "n": "Round3HeaderAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Round3HeaderText"
+  }
+ ]
+}

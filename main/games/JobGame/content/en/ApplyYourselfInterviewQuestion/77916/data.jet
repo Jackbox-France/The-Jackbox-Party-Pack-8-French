@@ -1,0 +1,35 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasQuestionAudio"
+  },
+  {
+   "t": "A",
+   "v": "question",
+   "n": "QuestionAudio",
+   "s": "Le bureau est toujours bien trop froid ou bien trop chaud. Que dites-vous lorsque le réparateur des radiateurs arrive ?"
+  },
+  {
+   "t": "S",
+   "v": "Le bureau est toujours bien trop froid ou bien trop chaud. Que dites-vous lorsque le réparateur des radiateurs arrive ?",
+   "n": "QuestionText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasRound3HeaderAudio"
+  },
+  {
+   "t": "A",
+   "v": "round3Header",
+   "n": "Round3HeaderAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Round3HeaderText"
+  }
+ ]
+}

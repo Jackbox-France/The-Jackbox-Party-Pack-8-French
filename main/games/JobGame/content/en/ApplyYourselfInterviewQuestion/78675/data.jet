@@ -1,0 +1,36 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasQuestionAudio"
+  },
+  {
+   "t": "A",
+   "v": "question",
+   "n": "QuestionAudio",
+   "s": "A peint {{BLANK}}\nAvec une compétence accrue pour {{BLANK}}"
+  },
+  {
+   "t": "S",
+   "v": "A peint {{BLANK}}\nAvec une compétence accrue pour {{BLANK}}",
+   "n": "QuestionText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasRound3HeaderAudio"
+  },
+  {
+   "t": "A",
+   "v": "round3Header",
+   "n": "Round3HeaderAudio",
+   "s": "Talents artistiques"
+  },
+  {
+   "t": "S",
+   "v": "Talents artistiques",
+   "n": "Round3HeaderText"
+  }
+ ]
+}

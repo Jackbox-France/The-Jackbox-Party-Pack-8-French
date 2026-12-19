@@ -1,0 +1,36 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasQuestionAudio"
+  },
+  {
+   "t": "A",
+   "v": "question",
+   "n": "QuestionAudio",
+   "s": "A coaché un groupe hétéroclite de {{BLANK}}\n\nA remporté le championnat {{BLANK}}"
+  },
+  {
+   "t": "S",
+   "v": "A coaché un groupe hétéroclite de {{BLANK}}\n\nA remporté le championnat {{BLANK}}",
+   "n": "QuestionText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasRound3HeaderAudio"
+  },
+  {
+   "t": "A",
+   "v": "round3Header",
+   "n": "Round3HeaderAudio",
+   "s": "Mentorat"
+  },
+  {
+   "t": "S",
+   "v": "Mentorat",
+   "n": "Round3HeaderText"
+  }
+ ]
+}

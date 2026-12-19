@@ -1,0 +1,36 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasQuestionAudio"
+  },
+  {
+   "t": "A",
+   "v": "question",
+   "n": "QuestionAudio",
+   "s": "Stagiaire aux cabinets d'avocats de {{BLANK}} & {{BLANK}}"
+  },
+  {
+   "t": "S",
+   "v": "Stagiaire aux cabinets d'avocats de {{BLANK}} & {{BLANK}}",
+   "n": "QuestionText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasRound3HeaderAudio"
+  },
+  {
+   "t": "A",
+   "v": "round3Header",
+   "n": "Round3HeaderAudio",
+   "s": "Expérience juridique"
+  },
+  {
+   "t": "S",
+   "v": "Expérience juridique",
+   "n": "Round3HeaderText"
+  }
+ ]
+}

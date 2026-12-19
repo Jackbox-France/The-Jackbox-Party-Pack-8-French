@@ -1,0 +1,36 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasQuestionAudio"
+  },
+  {
+   "t": "A",
+   "v": "question",
+   "n": "QuestionAudio",
+   "s": "J'ai appris à {{BLANK}} à l'aide de {{BLANK}}"
+  },
+  {
+   "t": "S",
+   "v": "J'ai appris à {{BLANK}} à l'aide de {{BLANK}}",
+   "n": "QuestionText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasRound3HeaderAudio"
+  },
+  {
+   "t": "A",
+   "v": "round3Header",
+   "n": "Round3HeaderAudio",
+   "s": "Expérience d'enseignement"
+  },
+  {
+   "t": "S",
+   "v": "Expérience d'enseignement",
+   "n": "Round3HeaderText"
+  }
+ ]
+}

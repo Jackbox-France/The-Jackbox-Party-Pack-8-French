@@ -1,0 +1,36 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasQuestionAudio"
+  },
+  {
+   "t": "A",
+   "v": "question",
+   "n": "QuestionAudio",
+   "s": "A étudié à {{BLANK}}\n\nA inventé \"Poulet & {{BLANK}}\""
+  },
+  {
+   "t": "S",
+   "v": "A étudié à {{BLANK}}\n\nA inventé \"Poulet & {{BLANK}}\"",
+   "n": "QuestionText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasRound3HeaderAudio"
+  },
+  {
+   "t": "A",
+   "v": "round3Header",
+   "n": "Round3HeaderAudio",
+   "s": "Expérience culinaire"
+  },
+  {
+   "t": "S",
+   "v": "Expérience culinaire",
+   "n": "Round3HeaderText"
+  }
+ ]
+}

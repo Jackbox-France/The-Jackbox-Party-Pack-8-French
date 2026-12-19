@@ -1,0 +1,36 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasQuestionAudio"
+  },
+  {
+   "t": "A",
+   "v": "question",
+   "n": "QuestionAudio",
+   "s": "{{BLANK}} mention très bien\nElu meilleur {{BLANK}}"
+  },
+  {
+   "t": "S",
+   "v": "{{BLANK}} mention très bien\nElu meilleur {{BLANK}}",
+   "n": "QuestionText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasRound3HeaderAudio"
+  },
+  {
+   "t": "A",
+   "v": "round3Header",
+   "n": "Round3HeaderAudio",
+   "s": "Distinctions scolaires"
+  },
+  {
+   "t": "S",
+   "v": "Distinctions scolaires",
+   "n": "Round3HeaderText"
+  }
+ ]
+}

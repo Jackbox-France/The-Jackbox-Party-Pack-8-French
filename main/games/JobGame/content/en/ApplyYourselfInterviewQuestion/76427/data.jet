@@ -1,0 +1,35 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasQuestionAudio"
+  },
+  {
+   "t": "A",
+   "v": "question",
+   "n": "QuestionAudio",
+   "s": "La carte d'anniversaire de Ted vient d'arriver sur votre bureau. Quel message écrivez-vous à l'intérieur ?"
+  },
+  {
+   "t": "S",
+   "v": "La carte d'anniversaire de Ted vient d'arriver sur votre bureau. Quel message écrivez-vous à l'intérieur ?",
+   "n": "QuestionText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasRound3HeaderAudio"
+  },
+  {
+   "t": "A",
+   "v": "round3Header",
+   "n": "Round3HeaderAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Round3HeaderText"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasQuestionAudio"
+  },
+  {
+   "t": "A",
+   "v": "question",
+   "n": "QuestionAudio",
+   "s": "Votre responsable vous offre un ordinateur portable d'entreprise sophistiqué, sans se rendre compte qu'on vous en a déjà donné un. Que faites-vous ?"
+  },
+  {
+   "t": "S",
+   "v": "Votre responsable vous offre un ordinateur portable d'entreprise sophistiqué, sans se rendre compte qu'on vous en a déjà donné un. Que faites-vous ?",
+   "n": "QuestionText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasRound3HeaderAudio"
+  },
+  {
+   "t": "A",
+   "v": "round3Header",
+   "n": "Round3HeaderAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Round3HeaderText"
+  }
+ ]
+}

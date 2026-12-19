@@ -1,0 +1,36 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasQuestionAudio"
+  },
+  {
+   "t": "A",
+   "v": "question",
+   "n": "QuestionAudio",
+   "s": "Pilote {{BLANK}} licencié\n\nCollectionneur de {{BLANK}} rares"
+  },
+  {
+   "t": "S",
+   "v": "Pilote {{BLANK}} licencié\n\nCollectionneur de {{BLANK}} rares",
+   "n": "QuestionText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasRound3HeaderAudio"
+  },
+  {
+   "t": "A",
+   "v": "round3Header",
+   "n": "Round3HeaderAudio",
+   "s": "Loisirs"
+  },
+  {
+   "t": "S",
+   "v": "Loisirs",
+   "n": "Round3HeaderText"
+  }
+ ]
+}

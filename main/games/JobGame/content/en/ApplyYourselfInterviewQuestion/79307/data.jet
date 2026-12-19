@@ -1,0 +1,35 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasQuestionAudio"
+  },
+  {
+   "t": "A",
+   "v": "question",
+   "n": "QuestionAudio",
+   "s": "Lors de vos vidéoconférences quotidiennes, une silhouette fantomatique sombre se tient derrière le client et se rapproche de plus en plus. Que faites-vous ?"
+  },
+  {
+   "t": "S",
+   "v": "Lors de vos vidéoconférences quotidiennes, une silhouette fantomatique sombre se tient derrière le client et se rapproche de plus en plus. Que faites-vous ?",
+   "n": "QuestionText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasRound3HeaderAudio"
+  },
+  {
+   "t": "A",
+   "v": "round3Header",
+   "n": "Round3HeaderAudio"
+  },
+  {
+   "t": "S",
+   "v": "",
+   "n": "Round3HeaderText"
+  }
+ ]
+}

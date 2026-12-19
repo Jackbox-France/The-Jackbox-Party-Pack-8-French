@@ -1,0 +1,36 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasQuestionAudio"
+  },
+  {
+   "t": "A",
+   "v": "question",
+   "n": "QuestionAudio",
+   "s": "Vérifié sur {{BLANK}}.com\n\nDevenu viral après {{BLANK}}"
+  },
+  {
+   "t": "S",
+   "v": "Vérifié sur {{BLANK}}.com\n\nDevenu viral après {{BLANK}}",
+   "n": "QuestionText"
+  },
+  {
+   "t": "B",
+   "v": "false",
+   "n": "HasRound3HeaderAudio"
+  },
+  {
+   "t": "A",
+   "v": "round3Header",
+   "n": "Round3HeaderAudio",
+   "s": "Réseaux sociaux"
+  },
+  {
+   "t": "S",
+   "v": "Réseaux sociaux",
+   "n": "Round3HeaderText"
+  }
+ ]
+}
